@@ -29,14 +29,6 @@ bio:
     My current research focuses on text-to-image generation with diffusion and flow-based
     models, controllable and interactive image editing, and large multimodal models.
 
-research_interests:
-  - Text-to-Image Generation
-  - Diffusion & Flow Models
-  - Controllable & Interactive Editing
-  - Large Multimodal Models
-  - Vision–Language Understanding
-  - Visual Storytelling
-
 # Supported icon names: scholar, linkedin, github, x, email, cv
 socials:
   - id: scholar

@@ -155,18 +155,14 @@ def render_logo_tile(logo: str, org_name: str, org_url: str | None = None) -> st
 
 def render_hero(profile: dict[str, Any], news: dict[str, Any]) -> str:
     bio_html = "\n".join(f"<p>{render_inline_md(p)}</p>" for p in profile.get("bio", []))
-    chips_html = "\n".join(
-        f'<span class="chip">{esc(topic)}</span>' for topic in profile.get("research_interests", [])
-    )
 
     social_pills = []
-    for idx, s in enumerate(profile.get("socials", [])):
+    for s in profile.get("socials", []):
         icon = SOCIAL_ICONS.get(s["id"], "")
         url = s["url"]
         ext = ' target="_blank" rel="noopener noreferrer"' if url.startswith("http") or url.endswith(".pdf") else ""
-        cls = "social-pill primary" if idx == 0 else "social-pill"
         social_pills.append(
-            f'<a class="{cls}" href="{esc(url)}"{ext}>{icon}<span>{esc(s["label"])}</span></a>'
+            f'<a class="social-pill" href="{esc(url)}"{ext}>{icon}<span>{esc(s["label"])}</span></a>'
         )
 
     hiring = profile.get("hiring_banner", {})
@@ -212,9 +208,6 @@ def render_hero(profile: dict[str, Any], news: dict[str, Any]) -> str:
             <p class="hero-tagline">{esc(profile["tagline"])}</p>
             <div class="hero-bio">
               {bio_html}
-            </div>
-            <div class="interest-chips" aria-label="Research interests">
-              {chips_html}
             </div>
             <div class="social-bar" aria-label="Profile links">
               {"".join(social_pills)}

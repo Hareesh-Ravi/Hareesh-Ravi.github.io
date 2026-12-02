@@ -408,23 +408,6 @@ button {
   text-decoration-color: var(--accent);
 }
 
-.interest-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 24px;
-}
-
-.chip {
-  font-size: 0.82rem;
-  font-weight: 500;
-  color: var(--text-secondary);
-  background: var(--bg-subtle);
-  border: 1px solid var(--border);
-  padding: 5px 12px;
-  border-radius: var(--radius-full);
-}
-
 .social-bar {
   display: flex;
   flex-wrap: wrap;
