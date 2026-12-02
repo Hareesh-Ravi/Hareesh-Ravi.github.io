@@ -1,11 +1,11 @@
-# Industry and applied research projects (strictly reverse chronological; featured: true highlights the lead project)
+# Industry and applied research projects (strictly reverse chronological; uniform card layout)
 projects:
   - id: firefly-5
     title: Adobe Firefly Image Model 5
     subtitle: High-fidelity text-to-image generation & prompt-based editing
     role: Technical Lead
     year: "2025"
-    featured: true
+    featured: false
     image: assets/images/projects/firefly5.webp
     image_alt: Collage of photorealistic and stylized image generations showcasing Adobe Firefly Image Model 5
     summary: >-

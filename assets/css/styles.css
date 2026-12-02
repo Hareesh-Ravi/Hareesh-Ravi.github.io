@@ -624,11 +624,6 @@ button {
   border-color: var(--border-strong);
 }
 
-.project-card.featured {
-  grid-template-columns: minmax(360px, 1.02fr) minmax(0, 0.98fr);
-  border-color: var(--accent-border);
-}
-
 .project-media {
   position: relative;
   background: var(--bg-media);
@@ -642,11 +637,6 @@ button {
   overflow: hidden;
 }
 
-.project-card.featured .project-media {
-  min-height: 300px;
-  padding: 20px;
-}
-
 .project-media img {
   width: 100%;
   height: auto;
@@ -654,10 +644,6 @@ button {
   object-fit: contain;
   border-radius: 10px;
   transition: transform 280ms ease;
-}
-
-.project-card.featured .project-media img {
-  max-height: 360px;
 }
 
 .project-media:hover img {
@@ -691,11 +677,6 @@ button {
   flex-direction: column;
   gap: 12px;
   flex: 1;
-}
-
-.project-card.featured .project-body {
-  padding: 32px 34px;
-  justify-content: center;
 }
 
 .project-top {
@@ -733,12 +714,6 @@ button {
   letter-spacing: -0.02em;
   margin: 0;
   color: var(--text-primary);
-}
-
-.project-card.featured .project-title {
-  font-family: var(--font-display);
-  font-size: clamp(1.65rem, 2.2vw, 2.05rem);
-  font-weight: 500;
 }
 
 .project-subtitle {
@@ -1748,12 +1723,10 @@ button {
 }
 
 @media (max-width: 780px) {
-  .project-card,
-  .project-card.featured {
+  .project-card {
     grid-template-columns: 1fr;
   }
-  .project-media,
-  .project-card.featured .project-media {
+  .project-media {
     border-right: none;
     border-bottom: 1px solid var(--border);
     min-height: 200px;

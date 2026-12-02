@@ -78,7 +78,7 @@ index.html            # Generated output served by GitHub Pages
    python3 scripts/optimize_images.py /path/to/image.png \
      --out assets/images/projects/<project-id>.webp --max-width 1400
    ```
-2. Add an entry in `data/projects.yaml` in **reverse-chronological order** (`featured: true` highlights the lead project; keep at most one `featured: true` item):
+2. Add an entry in `data/projects.yaml` in **reverse-chronological order** (all project cards share a uniform layout):
    ```yaml
    - id: project-slug
      title: Project Name
