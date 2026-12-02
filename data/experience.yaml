@@ -1,0 +1,162 @@
+# Work and research experience
+# logo can be a relative image path (assets/images/logos/...) OR a built-in badge key:
+#   svg:adobe | svg:rutgers | svg:anna
+work:
+  - organization: Adobe — Applied Research
+    url: https://www.adobe.com/products/firefly.html
+    role: Senior Applied Research Scientist
+    period: Sep 2021 – Present
+    location: San Jose, CA
+    logo: svg:adobe
+    summary: >-
+      Technical Lead for Adobe Firefly Image Models (Image 2 & Image 3), Style Match, and
+      Structure Match. Leading core model architecture, controllable generation, training,
+      and inference research for text-to-image diffusion/flow models and multimodal systems.
+
+  - organization: Adobe Research
+    url: https://research.adobe.com/
+    role: Deep Learning Research Intern
+    period: May 2020 – Aug 2020
+    location: San Jose, CA
+    logo: assets/images/logos/adobe_research.webp
+    advisors:
+      - name: Dr. Scott Cohen
+        url: https://research.adobe.com/person/scott-cohen/
+      - name: Dr. Kushal Kafle
+        url: https://kushalkafle.com/
+      - name: Dr. Jonathan Brandt
+        url: https://www.linkedin.com/in/jonathan-brandt-23b334/
+    summary: >-
+      Created the AESOP abstract creative visual storytelling dataset and multimodal story
+      completion model, published at ICCV 2021.
+
+  - organization: Rutgers University — IVI Lab
+    url: https://ivi.cs.rutgers.edu/
+    role: Graduate Research Assistant
+    period: Jan 2018 – Dec 2019
+    location: New Brunswick, NJ
+    logo: svg:rutgers
+    advisors:
+      - name: Dr. Mubbasir Kapadia
+        url: https://www.cs.rutgers.edu/~mk1353/
+      - name: Dr. Gerard de Melo
+        url: http://gerard.demelo.org/
+    summary: >-
+      Led a team on the DARPA SocialSim project for social network information flow
+      prediction (GitEvolve) and developed cross-modal coherence retrieval models (AAAI 2022).
+
+  - organization: Disney Research Los Angeles
+    url: https://studios.disneyresearch.com/
+    role: Project Associate Intern
+    period: Jun 2017 – Sep 2017
+    location: Los Angeles, CA
+    logo: assets/images/logos/drla.webp
+    advisors:
+      - name: Dr. Mubbasir Kapadia
+        url: https://ivi.cs.rutgers.edu/
+    summary: >-
+      Proposed the neural story illustration task and developed a hierarchical recurrent
+      architecture with sequential order embeddings, published at CVPR 2018.
+
+  - organization: IIIT-Delhi
+    url: https://www.iiitd.ac.in/
+    role: Research Associate
+    period: Nov 2013 – Jun 2016
+    location: New Delhi, India
+    logo: assets/images/logos/iiit_delhi.webp
+    advisors:
+      - name: Dr. A. V. Subramanyam
+        url: https://www.iiitd.ac.in/subramanyam
+    summary: >-
+      Researched image and video forgery detection and anti-forensics using quantization
+      and compression noise features (ICIP 2014/2015, ACM TOMM, IEEE SPL, JVCI).
+
+education:
+  - institution: Rutgers, The State University of New Jersey
+    url: https://www.cs.rutgers.edu/
+    degree: PhD in Computer Science
+    period: 2016 – 2021
+    logo: svg:rutgers
+    details: >-
+      Intelligent Visual Interfaces Lab · Thesis: Multimodal Story Comprehension ·
+      Advisors: Dr. Mubbasir Kapadia & Dr. Gerard de Melo
+
+  - institution: Anna University, Chennai
+    url: https://www.annauniv.edu/
+    degree: B.E. in Instrumentation & Control Engineering
+    period: 2009 – 2013
+    logo: svg:anna
+    details: Chennai, India
+
+interns:
+  - year: 2024
+    members:
+      - name: Maitreya Jitendra Patel
+        url: https://maitreyapatel.com/
+        affiliation: ASU
+        topic: Disentangled Representation Learning
+      - name: Song Wen
+        url: https://scholar.google.com/citations?user=yTQbz6AAAAAJ&hl=en&oi=sra
+        affiliation: Rutgers University
+        topic: Object-Centric Representation Learning
+      - name: Manuel Brack
+        url: https://ml-research.github.io/people/mbrack/index.html
+        affiliation: TU Darmstadt
+        topic: Text-to-Image Generation
+      - name: Xianghao Kong
+        url: https://kxh001.github.io/
+        affiliation: UC Riverside
+        topic: Image Generation as Scene Composition
+  - year: 2023
+    members:
+      - name: Wonwoong Cho
+        url: https://wonwoongcho.github.io/
+        affiliation: Purdue University
+        topic: Controllability of Diffusion Models
+        outcome: ECCV 2024
+
+teaching:
+  - role: Teaching Assistant
+    term: Spring 2021
+    course: Intro to Discrete Structures
+    institution: Rutgers University
+  - role: Teaching Assistant
+    term: Fall 2017
+    course: Topics in AI — Data Storytelling
+    institution: Rutgers University
+  - role: Teaching Assistant
+    term: Spring 2017
+    course: Principles of Programming Languages
+    institution: Rutgers University
+  - role: Teaching Assistant
+    term: Fall 2016
+    course: Intro to Discrete Structures
+    institution: Rutgers University
+
+service:
+  - year: "2024"
+    role: Program Committee
+    venues:
+      - CVPR 2024
+  - year: "2023"
+    role: Program Committee
+    venues:
+      - AAAI 2023
+      - CVPR 2023
+  - year: "2022"
+    role: Program Committee
+    venues:
+      - AAAI 2022
+      - CVPR 2022
+      - WACV 2022
+      - ECCV 2022
+  - year: "2021"
+    role: Program Committee
+    venues:
+      - NAACL 2021
+      - ACL 2021
+  - year: "2020"
+    role: Reviewer
+    venues:
+      - EMNLP 2020
+      - ICDM 2020

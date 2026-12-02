@@ -1,0 +1,32 @@
+# Chronological highlights (most recent first)
+items:
+  - date: "Jul 2024"
+    tag: Paper
+    text: >-
+      Our paper on enhanced controllability of diffusion models with
+      [Wonwoong Cho](https://wonwoongcho.github.io/) was accepted to **ECCV 2024**.
+  - date: "Apr 2024"
+    tag: Release
+    text: >-
+      Launched **Adobe Firefly Image Model 3**, where I served as Technical Lead for core
+      architecture, training, and inference improvements.
+  - date: "Oct 2023"
+    tag: Release
+    text: >-
+      Released **Adobe Firefly Image Model 2** along with **Style Match** (based on my
+      patent) and **Structure Match** controls.
+  - date: "Feb 2023"
+    tag: Preprint
+    text: >-
+      Released **PRedItOR** for text-guided image editing with a diffusion prior on
+      [arXiv](https://arxiv.org/abs/2302.07979).
+  - date: "Jun 2022"
+    tag: Code
+    text: >-
+      Open-sourced the **AESOP** dataset and code from ICCV 2021 on
+      [GitHub](https://github.com/adobe-research/aesop).
+  - date: "Sep 2021"
+    tag: Career
+    text: >-
+      Joined **Adobe Applied Research** (Sensei ML) after successfully defending my PhD
+      dissertation on *Multimodal Story Comprehension* at Rutgers University.

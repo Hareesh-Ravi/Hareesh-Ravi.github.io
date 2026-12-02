@@ -1,0 +1,69 @@
+name: Hareesh Ravi
+title: Senior Applied Research Scientist
+organization: Adobe Applied Research
+organization_url: https://www.adobe.com/products/firefly.html
+location: San Jose, CA
+avatar: assets/images/avatar.webp
+avatar_alt: Portrait of Hareesh Ravi
+tagline: Generative AI, Vision–Language Models, and Controllable Visual Synthesis
+meta_description: >-
+  Hareesh Ravi — Senior Applied Research Scientist at Adobe Applied Research working
+  on text-to-image generation, diffusion/flow models, interactive editing, and
+  multimodal models.
+
+# Bio paragraphs (inline markdown links [text](url) are rendered automatically)
+bio:
+  - >-
+    I am a Senior Applied Research Scientist on Adobe's Applied Research team working on
+    vision–language research and Generative AI, where I have led core model architecture,
+    controllability, training, and inference improvements behind Adobe Firefly Image Models.
+  - >-
+    I received my PhD in Computer Science from the
+    [Intelligent Visual Interfaces Lab](https://ivi.cs.rutgers.edu/) at
+    [Rutgers University](https://www.cs.rutgers.edu/), advised by
+    [Dr. Mubbasir Kapadia](https://www.cs.rutgers.edu/~mk1353/) and
+    [Dr. Gerard de Melo](http://gerard.demelo.org/). My dissertation focused on
+    *Multimodal Story Comprehension*, spanning story illustration, visual storytelling,
+    image captioning, and text-to-image retrieval.
+  - >-
+    My current research focuses on text-to-image generation with diffusion and flow-based
+    models, controllable and interactive image editing, and large multimodal models.
+
+research_interests:
+  - Text-to-Image Generation
+  - Diffusion & Flow Models
+  - Controllable & Interactive Editing
+  - Large Multimodal Models
+  - Vision–Language Understanding
+  - Visual Storytelling
+
+# Supported icon names: scholar, linkedin, github, x, email, cv
+socials:
+  - id: scholar
+    label: Google Scholar
+    url: https://scholar.google.com/citations?user=Lo7VgJ0AAAAJ&hl=en
+  - id: linkedin
+    label: LinkedIn
+    url: https://www.linkedin.com/in/rhareesh/
+  - id: github
+    label: GitHub
+    url: https://github.com/Hareesh-Ravi
+  - id: x
+    label: X / Twitter
+    url: https://x.com/Haree21
+  - id: email
+    label: Email
+    url: mailto:haravi@adobe.com
+  - id: cv
+    label: CV
+    url: resume/Ravi_Resume.pdf
+
+hiring_banner:
+  enabled: true
+  title: Open for Summer PhD Research Interns
+  body: >-
+    We are always on the lookout for summer PhD research interns working on
+    text-to-image generation, interactive and multi-turn editing, and multimodal models.
+    Reach out via email or LinkedIn with your CV if you are interested.
+  email: haravi@adobe.com
+  linkedin: https://www.linkedin.com/in/rhareesh/

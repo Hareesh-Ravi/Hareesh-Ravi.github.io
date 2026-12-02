@@ -1,0 +1,395 @@
+# Publications list (reverse chronological).
+# Categories: generative-ai | vision-language | forensics
+# Set selected: true to display in the default "Selected" view.
+publications:
+  - id: gcdm-eccv-2024
+    title: >-
+      Enhanced Controllability of Diffusion Models via Feature Disentanglement and
+      Realism-Enhanced Sampling Methods
+    authors:
+      - name: Wonwoong Cho
+        url: https://wonwoongcho.github.io/
+      - name: Hareesh Ravi
+        self: true
+      - name: Midhun Harikumar
+        url: https://www.linkedin.com/in/midhun-harikumar-9574b524/
+      - name: Vinh Khuc
+        url: https://www.linkedin.com/in/vinh-khuc-3390a52a/
+      - name: Krishna Kumar Singh
+        url: https://krsingh.cs.ucdavis.edu/
+      - name: Jingwan Lu
+        url: https://scholar.google.com/citations?user=jN2Y51YAAAAJ&hl=en&oi=ao
+      - name: David I. Inouye
+        url: https://www.davidinouye.com/
+      - name: Ajinkya Kale
+        url: https://www.linkedin.com/in/kaleajinkya/
+    venue: ECCV 2024
+    year: 2024
+    category: generative-ai
+    selected: true
+    image: assets/images/papers/gcdm_example.webp
+    image_alt: Feature disentanglement and realism-enhanced sampling results for diffusion models
+    links:
+      pdf: https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/05452.pdf
+      arxiv: https://arxiv.org/abs/2302.14368
+    bibtex: |
+      @inproceedings{cho2024enhanced,
+        title     = {Enhanced Controllability of Diffusion Models via Feature Disentanglement and Realism-Enhanced Sampling Methods},
+        author    = {Cho, Wonwoong and Ravi, Hareesh and Harikumar, Midhun and Khuc, Vinh and Singh, Krishna Kumar and Lu, Jingwan and Inouye, David I. and Kale, Ajinkya},
+        booktitle = {European Conference on Computer Vision (ECCV)},
+        year      = {2024}
+      }
+
+  - id: preditor-2023
+    title: "PRedItOR: Text Guided Image Editing with Diffusion Prior"
+    authors:
+      - name: Hareesh Ravi
+        self: true
+      - name: Sachin Kelkar
+        url: https://www.linkedin.com/in/sachinkelkar/
+      - name: Midhun Harikumar
+        url: https://www.linkedin.com/in/midhun-harikumar-9574b524/
+      - name: Ajinkya Kale
+        url: https://www.linkedin.com/in/kaleajinkya/
+    venue: arXiv Preprint 2023
+    year: 2023
+    category: generative-ai
+    selected: true
+    image: assets/images/papers/preditor_example.webp
+    image_alt: PRedItOR text-guided image editing examples using a diffusion prior
+    links:
+      pdf: https://arxiv.org/pdf/2302.07979.pdf
+      arxiv: https://arxiv.org/abs/2302.07979
+    bibtex: |
+      @article{ravi2023preditor,
+        title   = {PRedItOR: Text Guided Image Editing with Diffusion Prior},
+        author  = {Ravi, Hareesh and Kelkar, Sachin and Harikumar, Midhun and Kale, Ajinkya},
+        journal = {arXiv preprint arXiv:2302.07979},
+        year    = {2023}
+      }
+
+  - id: diffusion-prior-2023
+    title: Controlled and Conditional Text to Image Generation with Diffusion Prior
+    authors:
+      - name: Pranav Aggarwal
+        url: https://scholar.google.com/citations?hl=en&user=GBzNvsMAAAAJ&view_op=list_works&sortby=pubdate
+      - name: Hareesh Ravi
+        self: true
+      - name: et al.
+      - name: Ajinkya Kale
+        url: https://www.linkedin.com/in/kaleajinkya/
+    venue: arXiv Preprint 2023
+    year: 2023
+    category: generative-ai
+    selected: true
+    image: assets/images/papers/prior.webp
+    image_alt: Controlled and conditional text-to-image generation with diffusion prior
+    links:
+      pdf: https://arxiv.org/pdf/2302.11710.pdf
+      arxiv: https://arxiv.org/abs/2302.11710
+    bibtex: |
+      @article{aggarwal2023controlled,
+        title   = {Controlled and Conditional Text to Image Generation with Diffusion Prior},
+        author  = {Aggarwal, Pranav and Ravi, Hareesh and others and Kale, Ajinkya},
+        journal = {arXiv preprint arXiv:2302.11710},
+        year    = {2023}
+      }
+
+  - id: coherence-aaai-2022
+    title: Cross-Modal Coherence Model for Text-to-Image Retrieval
+    authors:
+      - name: Hareesh Ravi
+        self: true
+      - name: Malihe Alikhani
+        url: https://www.malihealikhani.com/
+      - name: Fangda Han
+        url: https://klory.github.io/
+      - name: Mubbasir Kapadia
+        url: https://ivi.cs.rutgers.edu/
+      - name: Vladimir Pavlovic
+        url: https://www.linkedin.com/in/vladimir-pavlovic-a5528412/
+      - name: Matthew Stone
+        url: https://people.cs.rutgers.edu/~mdstone/
+    venue: AAAI 2022
+    year: 2022
+    category: vision-language
+    selected: true
+    image: assets/images/papers/aaai_2022.webp
+    image_alt: Cross-Modal Coherence Model architecture and text-to-image retrieval examples
+    links:
+      pdf: https://ojs.aaai.org/index.php/AAAI/article/view/21285
+      arxiv: https://arxiv.org/abs/2109.11047
+      code: https://github.com/klory/Cross-Modal-Coherence-for-Text-to-Image-Retrieval
+    bibtex: |
+      @inproceedings{ravi2022crossmodal,
+        title     = {Cross-Modal Coherence Model for Text-to-Image Retrieval},
+        author    = {Ravi, Hareesh and Alikhani, Malihe and Han, Fangda and Kapadia, Mubbasir and Pavlovic, Vladimir and Stone, Matthew},
+        booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},
+        year      = {2022}
+      }
+
+  - id: aesop-iccv-2021
+    title: "AESOP: Abstract Encoding of Stories, Objects and Pictures"
+    authors:
+      - name: Hareesh Ravi
+        self: true
+      - name: Kushal Kafle
+        url: https://kushalkafle.com/
+      - name: Scott Cohen
+        url: https://research.adobe.com/person/scott-cohen/
+      - name: Jonathan Brandt
+        url: https://www.linkedin.com/in/jonathan-brandt-23b334/
+      - name: Mubbasir Kapadia
+        url: https://ivi.cs.rutgers.edu/
+    venue: ICCV 2021
+    year: 2021
+    category: vision-language
+    selected: true
+    image: assets/images/papers/aesop_example.webp
+    image_alt: AESOP creative visual storytelling dataset and multimodal story completion example
+    links:
+      pdf: https://openaccess.thecvf.com/content/ICCV2021/papers/Ravi_AESOP_Abstract_Encoding_of_Stories_Objects_and_Pictures_ICCV_2021_paper.pdf
+      project: https://openaccess.thecvf.com/content/ICCV2021/html/Ravi_AESOP_Abstract_Encoding_of_Stories_Objects_and_Pictures_ICCV_2021_paper.html
+      code: https://github.com/adobe-research/aesop
+    bibtex: |
+      @inproceedings{ravi2021aesop,
+        title     = {AESOP: Abstract Encoding of Stories, Objects, and Pictures},
+        author    = {Ravi, Hareesh and Kafle, Kushal and Cohen, Scott and Brandt, Jonathan and Kapadia, Mubbasir},
+        booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
+        pages     = {2052--2061},
+        year      = {2021}
+      }
+
+  - id: lantern-eacl-2021
+    title: Exploiting Image-Text Synergy for Contextual Image Captioning
+    authors:
+      - name: Sreyasi Nag Chowdhury
+      - name: Rajarshi Bhowmik
+      - name: Hareesh Ravi
+        self: true
+      - name: Gerhard Weikum
+      - name: Gerard de Melo
+        url: http://gerard.demelo.org/
+    venue: EACL 2021 (LANTERN Workshop)
+    year: 2021
+    award: Best Paper Award
+    category: vision-language
+    selected: false
+    image: assets/images/papers/eacl_2021.webp
+    image_alt: Contextual image captioning synergy diagram
+    links:
+      pdf: https://aclanthology.org/2021.lantern-1.3.pdf
+      project: https://aclanthology.org/2021.lantern-1.3/
+      code: https://github.com/Sreyasi/contextual_captions
+    bibtex: |
+      @inproceedings{nag-chowdhury-etal-2021-exploiting,
+        title     = {Exploiting Image-Text Synergy for Contextual Image Captioning},
+        author    = {Nag Chowdhury, Sreyasi and Bhowmik, Rajarshi and Ravi, Hareesh and Weikum, Gerhard and de Melo, Gerard},
+        booktitle = {Proceedings of the Third Workshop on Beyond Vision and LANguage: inTEgrating Real-world kNowledge (LANTERN), EACL},
+        year      = {2021}
+      }
+
+  - id: gitevolve-2020
+    title: "GitEvolve: Predicting the Evolution of GitHub Repositories"
+    authors:
+      - name: Honglu Zhou
+      - name: Hareesh Ravi
+        self: true
+      - name: Carlos M. Muniz
+      - name: Vahid Azizi
+      - name: Linda Ness
+      - name: Gerard de Melo
+        url: http://gerard.demelo.org/
+      - name: Mubbasir Kapadia
+        url: https://ivi.cs.rutgers.edu/
+    venue: arXiv Preprint 2020
+    year: 2020
+    category: vision-language
+    selected: false
+    image: assets/images/papers/gitevolve_2020.webp
+    image_alt: GitEvolve architecture for predicting GitHub repository evolution
+    links:
+      pdf: https://arxiv.org/pdf/2010.04366.pdf
+      arxiv: https://arxiv.org/abs/2010.04366
+      code: https://github.com/hongluzhou/GitEvolve
+      bib_file: bib/gitevolve_arxiv.bib
+    bibtex: |
+      @misc{zhou2020gitevolve,
+        title         = {GitEvolve: Predicting the Evolution of GitHub Repositories},
+        author        = {Honglu Zhou and Hareesh Ravi and Carlos M. Muniz and Vahid Azizi and Linda Ness and Gerard de Melo and Mubbasir Kapadia},
+        year          = {2020},
+        eprint        = {2010.04366},
+        archivePrefix = {arXiv},
+        primaryClass  = {cs.SI}
+      }
+
+  - id: ace-jvci-2020
+    title: Anti-forensics of Median Filtering and Contrast Enhancement
+    authors:
+      - name: Shishir Sharma
+      - name: Hareesh Ravi
+        self: true
+      - name: A. V. Subramanyam
+        url: https://www.iiitd.ac.in/subramanyam
+      - name: Sabu Emmanuel
+    venue: Journal of Visual Communication and Image Representation (JVCI) 2020
+    year: 2020
+    category: forensics
+    selected: false
+    image: assets/images/papers/ace_jvci.webp
+    image_alt: Anti-forensics of median filtering and contrast enhancement results
+    links:
+      pdf: https://www.sciencedirect.com/science/article/pii/S1047320319303037
+      bib_file: bib/ace_jvci_bib.bib
+    bibtex: |
+      @article{sharma2020antiforensics,
+        title   = {Anti-forensics of median filtering and contrast enhancement},
+        author  = {Sharma, Shishir and Ravi, Hareesh and Subramanyam, A. V. and Emmanuel, Sabu},
+        journal = {Journal of Visual Communication and Image Representation},
+        volume  = {66},
+        pages   = {102682},
+        year    = {2020},
+        doi     = {10.1016/j.jvcir.2019.102682}
+      }
+
+  - id: show-me-a-story-cvpr-2018
+    title: "Show Me a Story: Towards Coherent Neural Story Illustration"
+    authors:
+      - name: Hareesh Ravi
+        self: true
+      - name: Lezi Wang
+        url: https://scholar.google.com/citations?user=B6JR50gAAAAJ&hl=en&oi=sra
+      - name: Carlos Muniz
+      - name: Leonid Sigal
+        url: https://www.cs.ubc.ca/~lsigal/
+      - name: Dimitris Metaxas
+        url: https://people.cs.rutgers.edu/~dnm/
+      - name: Mubbasir Kapadia
+        url: https://ivi.cs.rutgers.edu/
+    venue: CVPR 2018
+    year: 2018
+    category: vision-language
+    selected: true
+    image: assets/images/papers/cvpr_2018.webp
+    image_alt: Show Me a Story coherent neural story illustration architecture
+    links:
+      pdf: https://openaccess.thecvf.com/content_cvpr_2018/papers/Ravi_Show_Me_a_CVPR_2018_paper.pdf
+      code: https://github.com/Hareesh-Ravi/Show-Me-A-Story
+      bib_file: bib/showMeAStory_bib.bib
+    bibtex: |
+      @inproceedings{ravi2018show,
+        title     = {Show Me a Story: Towards Coherent Neural Story Illustration},
+        author    = {Ravi, Hareesh and Wang, Lezi and Muniz, Carlos and Sigal, Leonid and Metaxas, Dimitris and Kapadia, Mubbasir},
+        booktitle = {Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)},
+        year      = {2018}
+      }
+
+  - id: tomm-2016
+    title: Forensic Analysis of Linear and Nonlinear Image Filtering Using Quantization Noise
+    authors:
+      - name: Hareesh Ravi
+        self: true
+      - name: A. V. Subramanyam
+        url: https://www.iiitd.ac.in/subramanyam
+      - name: Sabu Emmanuel
+    venue: ACM TOMM 2016
+    year: 2016
+    category: forensics
+    selected: false
+    links:
+      pdf: https://doi.org/10.1145/2857069
+      code: https://github.com/Hareesh-Ravi/Image-Filtering-Detection
+      bib_file: bib/acm_tomm_bib.bib
+    bibtex: |
+      @article{ravi2016forensic,
+        title   = {Forensic Analysis of Linear and Nonlinear Image Filtering Using Quantization Noise},
+        author  = {Ravi, Hareesh and Subramanyam, A. V. and Emmanuel, Sabu},
+        journal = {ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM)},
+        volume  = {12},
+        number  = {3},
+        pages   = {1--23},
+        year    = {2016},
+        doi     = {10.1145/2857069}
+      }
+
+  - id: ace-spl-2016
+    title: "ACE — An Effective Anti-forensic Contrast Enhancement Technique"
+    authors:
+      - name: Hareesh Ravi
+        self: true
+      - name: A. V. Subramanyam
+        url: https://www.iiitd.ac.in/subramanyam
+      - name: Sabu Emmanuel
+    venue: IEEE Signal Processing Letters 2016
+    year: 2016
+    category: forensics
+    selected: false
+    links:
+      pdf: https://doi.org/10.1109/LSP.2015.2509477
+      code: https://github.com/Hareesh-Ravi/ACE
+      bib_file: bib/ace_bib.bib
+    bibtex: |
+      @article{ravi2016ace,
+        title   = {ACE -- An Effective Anti-forensic Contrast Enhancement Technique},
+        author  = {Ravi, Hareesh and Subramanyam, A. V. and Emmanuel, Sabu},
+        journal = {IEEE Signal Processing Letters},
+        volume  = {23},
+        number  = {2},
+        pages   = {212--216},
+        year    = {2016},
+        doi     = {10.1109/LSP.2015.2509477}
+      }
+
+  - id: icip-2015
+    title: Spatial Domain Quantization Noise Based Image Filtering Detection
+    authors:
+      - name: Hareesh Ravi
+        self: true
+      - name: A. V. Subramanyam
+        url: https://www.iiitd.ac.in/subramanyam
+      - name: Sabu Emmanuel
+    venue: IEEE ICIP 2015
+    year: 2015
+    category: forensics
+    selected: false
+    image: assets/images/papers/icip_2015.webp
+    image_alt: Spatial domain quantization noise filtering detection diagram
+    links:
+      pdf: https://doi.org/10.1109/ICIP.2015.7350986
+      code: https://github.com/Hareesh-Ravi/Image-Filtering-Detection
+      bib_file: bib/icip_2015_bib.bib
+    bibtex: |
+      @inproceedings{ravi2015spatial,
+        title     = {Spatial Domain Quantization Noise Based Image Filtering Detection},
+        author    = {Ravi, Hareesh and Subramanyam, A. V. and Emmanuel, Sabu},
+        booktitle = {IEEE International Conference on Image Processing (ICIP)},
+        pages     = {1180--1184},
+        year      = {2015},
+        doi       = {10.1109/ICIP.2015.7350986}
+      }
+
+  - id: icip-2014
+    title: Compression Noise Based Video Forgery Detection
+    authors:
+      - name: Hareesh Ravi
+        self: true
+      - name: A. V. Subramanyam
+        url: https://www.iiitd.ac.in/subramanyam
+      - name: Gaurav Gupta
+      - name: B. Avinash Kumar
+    venue: IEEE ICIP 2014
+    year: 2014
+    category: forensics
+    selected: false
+    links:
+      pdf: https://doi.org/10.1109/ICIP.2014.7026083
+      bib_file: bib/icip_2014_bib.bib
+    bibtex: |
+      @inproceedings{ravi2014compression,
+        title     = {Compression Noise Based Video Forgery Detection},
+        author    = {Ravi, Hareesh and Subramanyam, A. V. and Gupta, Gaurav and Kumar, B. Avinash},
+        booktitle = {IEEE International Conference on Image Processing (ICIP)},
+        pages     = {5352--5356},
+        year      = {2014},
+        doi       = {10.1109/ICIP.2014.7026083}
+      }

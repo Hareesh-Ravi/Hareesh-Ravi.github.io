@@ -1,0 +1,104 @@
+# Industry and applied research projects (displayed in order; featured: true spans full width)
+projects:
+  - id: firefly-3
+    title: Adobe Firefly Image Model 3
+    subtitle: Next-generation text-to-image foundation model
+    role: Technical Lead
+    year: "2024"
+    featured: true
+    image: assets/images/projects/firefly3.webp
+    image_alt: Generated artwork showcasing Adobe Firefly Image Model 3
+    summary: >-
+      Adobe's flagship text-to-image generative model delivering major leaps in visual
+      quality, photorealism, lighting, and prompt alignment across Adobe Photoshop and
+      Firefly web. As Technical Lead, I led core architectural design, training, and
+      inference improvements.
+    highlights:
+      - Core architecture & scaling improvements
+      - Training recipe and inference optimization
+      - Shipped across Adobe Firefly & Photoshop
+    links:
+      - label: The Verge
+        url: https://www.theverge.com/2024/4/23/24138011/adobe-firefly-3-ai-model-photoshop-tools-reference-image
+      - label: VentureBeat
+        url: https://venturebeat.com/ai/adobe-launches-firefly-3-with-full-ai-image-generation-in-photoshop/
+      - label: TechRadar
+        url: https://www.techradar.com/computing/adobe-firefly-s-latest-image-model-looks-like-a-generational-leap-and-i-can-t-wait-to-try-it
+      - label: PCMag
+        url: https://www.pcmag.com/reviews/adobe-firefly
+
+  - id: style-match
+    title: Style Match — Firefly Image Model 2
+    subtitle: Zero-shot stylized image generation
+    role: Patent & Lead Inventor
+    year: "2023"
+    featured: false
+    image: assets/images/projects/firefly2_style.webp
+    image_alt: Style Match examples transferring visual style from reference images in Adobe Firefly
+    summary: >-
+      State-of-the-art zero-shot stylized image generation conditioned on both a text
+      prompt and a style reference image, shipped in Adobe Firefly Image Model 2. Powered
+      by my patent on zero-shot stylized image generation for diffusion models.
+    links:
+      - label: Adobe HelpX
+        url: https://helpx.adobe.com/in/firefly/using/style-match.html
+      - label: TechCrunch
+        url: https://techcrunch.com/2023/10/10/adobe-firefly-can-now-generate-more-realistic-images/
+      - label: CG Channel
+        url: https://www.cgchannel.com/2023/10/adobe-launches-new-image-2-ai-model-in-firefly/
+      - label: AI Business
+        url: https://aibusiness.com/nlp/adobe-rolls-out-firefly-2-embeds-ai-across-its-apps
+
+  - id: structure-match
+    title: Structure Match — Firefly Image Model 2
+    subtitle: Reference-guided spatial & layout control
+    role: Technical Lead
+    year: "2024"
+    featured: false
+    image: assets/images/projects/firefly2_structure.webp
+    image_alt: Structure Match examples preserving layout and geometry from reference images
+    summary: >-
+      Enables generating images conditioned on both a text prompt and a structural
+      reference image to preserve layout, composition, and geometry in Adobe Firefly
+      Image Model 2. Both Structure Match and Style Match were recognized as best-in-class
+      creative controls by ZDNet.
+    links:
+      - label: ZDNet Review
+        url: https://www.zdnet.com/article/best-ai-image-generator/
+
+  - id: photo-controls
+    title: Photographic & Content Type Control
+    subtitle: Fine-grained camera, depth, and content conditioning
+    role: Co-Lead
+    year: "2024"
+    featured: false
+    image: assets/images/projects/firefly2_photo.webp
+    image_alt: Photographic controls adjusting aperture, shutter speed, and field of view in Firefly
+    summary: >-
+      Research-driven photographic settings (aperture, shutter speed, field of view) and
+      content-type controls for Adobe Firefly Image Model 2, giving creators intuitive,
+      predictable control over photographic realism and artistic rendering.
+    links:
+      - label: Adobe Release Notes
+        url: https://helpx.adobe.com/firefly/using/whats-new/2024.html
+
+  - id: firefly-2
+    title: Adobe Firefly Image Model 2
+    subtitle: Commercially safe text-to-image foundation model
+    role: Co-Technical Lead
+    year: "2023"
+    featured: false
+    image: assets/images/projects/firefly2.webp
+    image_alt: Photorealistic and artistic image generations from Adobe Firefly Image Model 2
+    summary: >-
+      Adobe's second-generation text-to-image generative model delivering major advances
+      in image quality, aesthetics, and photorealism while trained on licensed,
+      commercially safe data. Co-led the project and contributed core architectural design
+      choices improving realism and prompt alignment.
+    links:
+      - label: CNET
+        url: https://www.cnet.com/tech/services-and-software/adobe-firefly-review-ai-images-for-artists-and-stock-photo-fans/
+      - label: TechCrunch
+        url: https://techcrunch.com/2023/10/10/adobe-firefly-can-now-generate-more-realistic-images/
+      - label: AI Business
+        url: https://aibusiness.com/nlp/adobe-rolls-out-firefly-2-embeds-ai-across-its-apps
