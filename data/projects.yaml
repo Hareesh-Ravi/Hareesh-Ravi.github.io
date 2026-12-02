@@ -1,11 +1,33 @@
 # Industry and applied research projects (displayed in order; featured: true spans full width)
 projects:
+  - id: firefly-5-layered
+    title: Layered Image Generation — Firefly Image Model 5
+    subtitle: Context-aware layered image generation and editing
+    role: Technical Lead
+    year: "2025"
+    featured: true
+    image: assets/images/projects/firefly5_layered.webp
+    image_alt: Layered Image Generation in Adobe Firefly Image Model 5 showing a scene decomposed into editable object and background layers
+    summary: >-
+      Context-aware layered image generation and editing shipped as part of Adobe
+      Firefly Image Model 5. Generates and edits images as separate object and
+      background layers while keeping lighting, shadows, and perspective consistent
+      across the scene. As Technical Lead, I led the project from initial vision
+      through launch.
+    highlights:
+      - Context-aware layered generation & object editing
+      - Consistent lighting, shadows & scene perspective
+      - Part of Adobe Firefly Image Model 5
+    links:
+      - label: Demo Video (LinkedIn)
+        url: https://lnkd.in/p/gAU3Mjs3
+
   - id: firefly-3
     title: Adobe Firefly Image Model 3
     subtitle: Next-generation text-to-image foundation model
     role: Technical Lead
     year: "2024"
-    featured: true
+    featured: false
     image: assets/images/projects/firefly3.webp
     image_alt: Generated artwork showcasing Adobe Firefly Image Model 3
     summary: >-

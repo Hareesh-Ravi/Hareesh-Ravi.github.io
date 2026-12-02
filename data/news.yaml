@@ -20,6 +20,11 @@ items:
       [arXiv](https://arxiv.org/abs/2510.12789),
       [project page](https://thekevinli.github.io/unifusion/)).
   - date: "Oct 2025"
+    tag: Release
+    text: >-
+      Launched **Layered Image Generation** as part of **Adobe Firefly Image Model 5**,
+      where I served as Technical Lead ([demo video](https://lnkd.in/p/gAU3Mjs3)).
+  - date: "Oct 2025"
     tag: Paper
     text: >-
       Our synthetic training captions study with [Manuel Brack](https://ml-research.github.io/people/mbrack/index.html)
