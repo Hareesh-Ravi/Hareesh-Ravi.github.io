@@ -99,6 +99,7 @@ index.html            # Generated output served by GitHub Pages
 - Edit `data/experience.yaml`:
   - **Work logos:** Put new logo images in `assets/images/logos/<org>.webp` (square or 4:3, <= 400 px wide) and reference `assets/images/logos/<org>.webp`. Built-in SVG marks are also available: `svg:adobe`, `svg:rutgers`, `svg:anna`.
   - **Interns:** Add under `interns:` grouped by `year` (newest year first). Use `papers: [{label, url}]` to attach clickable paper badges and `status: Under Review` for works currently under review.
+  - **Academic service:** Add entries under `service:` (newest year first). Each venue can be a plain string (e.g. `CVPR 2027`) or an object `{name, award, url}` for highlighted recognitions like `Outstanding Reviewer`.
   - **Hiring banner:** Toggle `hiring_banner.enabled: true/false` or edit text in `data/profile.yaml` (rendered right below the hero bio, before Recent Highlights, with inline markdown link support).
   - **Recent highlights:** Keep `data/news.yaml` strictly reverse-chronological and limited to the last ~1.5 years.
 - Rebuild and validate.

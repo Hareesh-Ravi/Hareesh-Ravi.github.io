@@ -175,6 +175,25 @@ teaching:
     institution: Rutgers University
 
 service:
+  - year: "2027"
+    role: Program Committee
+    venues:
+      - CVPR 2027
+  - year: "2026"
+    role: Program Committee
+    venues:
+      - name: ECCV 2026
+        award: Outstanding Reviewer
+        url: https://eccv.ecva.net/Conferences/2026/ProgramCommittee#outstanding-reviewer
+      - NeurIPS 2026
+      - CVPR 2026
+  - year: "2025"
+    role: Program Committee
+    venues:
+      - name: CVPR 2025
+        award: Outstanding Reviewer
+        url: https://cvpr.thecvf.com/Conferences/2025/ProgramCommittee#all-outstanding-reviewer
+      - ICCV 2025
   - year: "2024"
     role: Program Committee
     venues:

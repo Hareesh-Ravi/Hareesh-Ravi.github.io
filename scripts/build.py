@@ -636,7 +636,30 @@ def render_teaching_service(exp_data: dict[str, Any]) -> str:
 
     service_rows = []
     for s in exp_data.get("service", []):
-        pills = "".join(f'<span class="venue-pill">{esc(v)}</span>' for v in s.get("venues", []))
+        pill_parts = []
+        for v in s.get("venues", []):
+            if isinstance(v, dict):
+                vname = esc(v["name"])
+                award = v.get("award")
+                url = v.get("url")
+                inner = f'<span class="venue-name">{vname}</span>'
+                if award:
+                    inner = (
+                        f'<span class="venue-star" aria-hidden="true">&#9733;</span>'
+                        f'<span class="venue-name">{vname}</span>'
+                        f'<span class="venue-award">{esc(award)}</span>'
+                    )
+                cls = "venue-pill outstanding" if award else "venue-pill"
+                if url:
+                    pill_parts.append(
+                        f'<a class="{cls}" href="{esc(url)}" target="_blank" rel="noopener noreferrer">'
+                        f"{inner}{EXTERNAL_ICON}</a>"
+                    )
+                else:
+                    pill_parts.append(f'<span class="{cls}">{inner}</span>')
+            else:
+                pill_parts.append(f'<span class="venue-pill">{esc(v)}</span>')
+        pills = "".join(pill_parts)
         service_rows.append(
             f"""
             <div class="service-row">

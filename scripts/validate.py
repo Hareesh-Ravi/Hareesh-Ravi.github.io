@@ -132,6 +132,14 @@ def main() -> int:
                 check_url(m["url"], f"experience.interns[{yr}][{m.get('name')}].url", errors)
             for p in m.get("papers", []):
                 check_url(p.get("url", ""), f"experience.interns[{yr}][{m.get('name')}].papers", errors)
+    for row in exp.get("service", []):
+        yr = row.get("year")
+        for v in row.get("venues", []):
+            if isinstance(v, dict):
+                if not v.get("name"):
+                    errors.append(f"experience.service[{yr}]: venue entry missing 'name'")
+                if v.get("url"):
+                    check_url(v["url"], f"experience.service[{yr}][{v.get('name')}].url", errors)
 
     # Generated index.html checks
     index_path = ROOT / "index.html"

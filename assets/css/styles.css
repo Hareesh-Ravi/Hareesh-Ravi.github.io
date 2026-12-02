@@ -1553,6 +1553,9 @@ button {
 }
 
 .venue-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   font-family: var(--font-mono);
   font-size: 0.76rem;
   font-weight: 600;
@@ -1561,6 +1564,38 @@ button {
   background: var(--bg-subtle);
   border: 1px solid var(--border);
   color: var(--text-primary);
+  transition: border-color var(--transition), background var(--transition), transform var(--transition);
+}
+
+.venue-pill svg {
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+  opacity: 0.85;
+}
+
+.venue-pill.outstanding {
+  background: var(--amber-soft);
+  border-color: rgba(251, 191, 36, 0.36);
+  color: var(--amber);
+}
+
+.venue-pill.outstanding:hover {
+  border-color: var(--amber);
+  background: rgba(251, 191, 36, 0.22);
+  color: var(--amber);
+  transform: translateY(-1px);
+}
+
+.venue-star {
+  font-size: 0.88rem;
+  line-height: 1;
+}
+
+.venue-award {
+  font-weight: 500;
+  padding-left: 6px;
+  border-left: 1px solid rgba(251, 191, 36, 0.35);
 }
 
 /* ---------- Footer ---------- */
