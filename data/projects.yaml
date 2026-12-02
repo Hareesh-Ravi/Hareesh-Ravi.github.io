@@ -1,23 +1,43 @@
 # Industry and applied research projects (strictly reverse chronological; featured: true highlights the lead project)
 projects:
-  - id: firefly-5-layered
-    title: Layered Image Generation — Firefly Image Model 5
-    subtitle: Context-aware layered image generation and editing
+  - id: firefly-5
+    title: Adobe Firefly Image Model 5
+    subtitle: High-fidelity text-to-image generation & prompt-based editing
     role: Technical Lead
     year: "2025"
     featured: true
-    image: assets/images/projects/firefly5_layered.webp
-    image_alt: Layered Image Generation in Adobe Firefly Image Model 5 showing a scene decomposed into editable object and background layers
+    image: assets/images/projects/firefly5.webp
+    image_alt: Collage of photorealistic and stylized image generations showcasing Adobe Firefly Image Model 5
     summary: >-
-      Context-aware layered image generation and editing shipped as part of Adobe
+      Adobe's next-generation commercially safe image foundation model delivering major
+      advances in photorealistic text-to-image quality (native 4MP resolution, lighting,
+      textures, and lifelike human portraits) alongside precise prompt-based image
+      editing (Prompt to Edit) that preserves the rest of the scene.
+    highlights:
+      - High-fidelity text-to-image quality (native 4MP photorealism)
+      - Prompt-based image editing (Prompt to Edit)
+      - Launched at Adobe MAX 2025
+    links:
+      - label: Adobe Blog
+        url: https://blog.adobe.com/en/publish/2025/10/28/explore-new-adobe-firefly-your-all-in-one-home-ai-powered-creativity
+
+  - id: firefly-5-layered
+    title: Layered Image Generation — Firefly Image Model 5
+    subtitle: Context-aware layered image generation and editing (Demoed)
+    role: Technical Lead
+    year: "2025"
+    featured: false
+    image: assets/images/projects/firefly5_layered.webp
+    image_alt: Layered Image Generation demo in Adobe Firefly Image Model 5 showing a scene decomposed into editable object and background layers
+    summary: >-
+      Context-aware layered image generation and editing demoed as part of Adobe
       Firefly Image Model 5. Generates and edits images as separate object and
       background layers while keeping lighting, shadows, and perspective consistent
-      across the scene. As Technical Lead, I led the project from initial vision
-      through launch.
+      across the scene.
     highlights:
       - Context-aware layered generation & object editing
       - Consistent lighting, shadows & scene perspective
-      - Part of Adobe Firefly Image Model 5
+      - Demoed at Adobe MAX 2025 as part of Firefly Image Model 5
     links:
       - label: Demo Video (LinkedIn)
         url: https://lnkd.in/p/gAU3Mjs3

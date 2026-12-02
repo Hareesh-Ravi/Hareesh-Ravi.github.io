@@ -9,10 +9,10 @@ work:
     location: San Jose, CA
     logo: svg:adobe
     summary: >-
-      Technical Lead for Adobe Firefly Image Models (Image 2, Image 3 & Image 5 Layered
-      Image Generation), Style Match, and Structure Match. Leading core model architecture,
-      controllable generation, training, and inference research for text-to-image
-      diffusion/flow models and multimodal systems.
+      Technical Lead for Adobe Firefly Image Models (Image 2, Image 3 & Image 5),
+      Firefly Image Editing, Style Match, and Structure Match. Leading core model
+      architecture, controllable generation, interactive editing, training, and inference
+      research for text-to-image diffusion/flow models and multimodal systems.
 
   - organization: Adobe Research
     url: https://research.adobe.com/
