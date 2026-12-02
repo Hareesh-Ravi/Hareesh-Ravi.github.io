@@ -1306,6 +1306,18 @@ button {
   gap: 16px;
 }
 
+.intern-grid.cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.intern-grid.cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.intern-grid.cols-1 {
+  grid-template-columns: minmax(0, 420px);
+}
+
 .intern-card {
   background: var(--bg-elevated);
   border: 1px solid var(--border);
@@ -1345,13 +1357,58 @@ button {
   line-height: 1.48;
 }
 
+.intern-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: auto;
+  padding-top: 10px;
+}
+
+.intern-paper-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  background: var(--green-soft);
+  border: 1px solid rgba(45, 212, 191, 0.28);
+  color: var(--green);
+}
+
+.intern-paper-link:hover {
+  background: var(--green);
+  color: #0B0E14;
+  border-color: var(--green);
+}
+
+.intern-paper-link svg {
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+}
+
+.intern-status {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+
 .intern-outcome {
-  margin-top: 6px;
   align-self: flex-start;
   font-family: var(--font-mono);
   font-size: 0.72rem;
   font-weight: 600;
-  padding: 2px 9px;
+  padding: 4px 10px;
   border-radius: var(--radius-full);
   background: var(--green-soft);
   color: var(--green);
@@ -1601,7 +1658,8 @@ button {
   .news-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .intern-grid {
+  .intern-grid,
+  .intern-grid.cols-3 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .project-card.featured {
@@ -1653,7 +1711,10 @@ button {
     padding: 36px 0 36px;
   }
   .news-grid,
-  .intern-grid {
+  .intern-grid,
+  .intern-grid.cols-3,
+  .intern-grid.cols-2,
+  .intern-grid.cols-1 {
     grid-template-columns: 1fr;
   }
   .exp-card {

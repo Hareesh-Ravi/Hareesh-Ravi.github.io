@@ -1,5 +1,26 @@
 # Chronological highlights (most recent first)
 items:
+  - date: "2026"
+    tag: Latest
+    text: >-
+      Released new work on **Agentic Animation** from our Summer 2026 internship with
+      [Aayush Verma](https://aayush-v.github.io/) on
+      [OpenReview](https://openreview.net/pdf?id=Y6XRMzC7Vt).
+  - date: "Jun 2026"
+    tag: Paper
+    text: >-
+      **QARE** (*Towards Text-Guided Attribute-Disentangled Multimodal Representation Learning*)
+      with [Yibing Wei](https://yibingwei-1.github.io/) accepted to **CVPR 2026 Findings**.
+  - date: "Oct 2025"
+    tag: Preprint
+    text: >-
+      Released **UniFusion** (*Vision-Language Model as Unified Encoder in Image Generation*) on
+      [arXiv](https://arxiv.org/abs/2510.12789) and [project page](https://thekevinli.github.io/unifusion/).
+  - date: "Oct 2025"
+    tag: Paper
+    text: >-
+      Our synthetic training captions study with [Manuel Brack](https://ml-research.github.io/people/mbrack/index.html)
+      appeared at **ICCV Workshops 2025** ([arXiv](https://arxiv.org/abs/2506.16679)).
   - date: "Jul 2024"
     tag: Paper
     text: >-
@@ -10,23 +31,3 @@ items:
     text: >-
       Launched **Adobe Firefly Image Model 3**, where I served as Technical Lead for core
       architecture, training, and inference improvements.
-  - date: "Oct 2023"
-    tag: Release
-    text: >-
-      Released **Adobe Firefly Image Model 2** along with **Style Match** (based on my
-      patent) and **Structure Match** controls.
-  - date: "Feb 2023"
-    tag: Preprint
-    text: >-
-      Released **PRedItOR** for text-guided image editing with a diffusion prior on
-      [arXiv](https://arxiv.org/abs/2302.07979).
-  - date: "Jun 2022"
-    tag: Code
-    text: >-
-      Open-sourced the **AESOP** dataset and code from ICCV 2021 on
-      [GitHub](https://github.com/adobe-research/aesop).
-  - date: "Sep 2021"
-    tag: Career
-    text: >-
-      Joined **Adobe Applied Research** (Sensei ML) after successfully defending my PhD
-      dissertation on *Multimodal Story Comprehension* at Rutgers University.

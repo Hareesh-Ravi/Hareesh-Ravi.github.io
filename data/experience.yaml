@@ -89,11 +89,44 @@ education:
     details: Chennai, India
 
 interns:
+  - year: 2026
+    members:
+      - name: Shashank Gupta
+        url: https://scholar.google.com/citations?user=UYT2VwkAAAAJ&hl=en
+        affiliation: University of Texas at Austin
+        topic: Storyboarding for Consistent and Controllable Video Generation
+        status: Under Review
+      - name: Manan Shah
+        url: https://cs-mshah.github.io/
+        affiliation: Carnegie Mellon University (CMU)
+        topic: Layered Video Generation
+        status: Under Review
+      - name: Aayush Verma
+        url: https://aayush-v.github.io/
+        affiliation: Arizona State University
+        topic: Agentic Animation
+        papers:
+          - label: OpenReview Paper
+            url: https://openreview.net/pdf?id=Y6XRMzC7Vt
+  - year: 2025
+    members:
+      - name: Maitreya Jitendra Patel
+        url: https://maitreyapatel.com/
+        affiliation: Arizona State University
+        topic: Fast Diffusion Models
+        status: Under Review
+      - name: Yibing Wei
+        url: https://yibingwei-1.github.io/
+        affiliation: UW–Madison
+        topic: Text-Guided Representations
+        papers:
+          - label: CVPR 2026 Findings
+            url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Lo7VgJ0AAAAJ&sortby=pubdate&citation_for_view=Lo7VgJ0AAAAJ:ZeXyd9-uunAC
   - year: 2024
     members:
       - name: Maitreya Jitendra Patel
         url: https://maitreyapatel.com/
-        affiliation: ASU
+        affiliation: Arizona State University
         topic: Disentangled Representation Learning
       - name: Song Wen
         url: https://scholar.google.com/citations?user=yTQbz6AAAAAJ&hl=en&oi=sra
@@ -102,7 +135,12 @@ interns:
       - name: Manuel Brack
         url: https://ml-research.github.io/people/mbrack/index.html
         affiliation: TU Darmstadt
-        topic: Text-to-Image Generation
+        topic: Text-to-Image Generation & Synthetic Captions
+        papers:
+          - label: ICCVW 2025 (Captions)
+            url: https://arxiv.org/abs/2506.16679
+          - label: UniFusion (arXiv 2025)
+            url: https://arxiv.org/abs/2510.12789
       - name: Xianghao Kong
         url: https://kxh001.github.io/
         affiliation: UC Riverside
@@ -113,7 +151,9 @@ interns:
         url: https://wonwoongcho.github.io/
         affiliation: Purdue University
         topic: Controllability of Diffusion Models
-        outcome: ECCV 2024
+        papers:
+          - label: ECCV 2024
+            url: https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/05452.pdf
 
 teaching:
   - role: Teaching Assistant

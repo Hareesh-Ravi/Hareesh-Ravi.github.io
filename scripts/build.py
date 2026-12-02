@@ -91,6 +91,14 @@ EXTERNAL_ICON = (
     "</svg>"
 )
 
+PAPER_ICON = (
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
+    'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>'
+    '<path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/>'
+    "</svg>"
+)
+
 
 def load_yaml(name: str) -> Any:
     path = DATA_DIR / name
@@ -534,30 +542,41 @@ def render_mentoring(profile: dict[str, Any], exp_data: dict[str, Any]) -> str:
 
     year_blocks = []
     for group in exp_data.get("interns", []):
+        members = group.get("members", [])
+        cols_cls = f" cols-{min(len(members), 4)}" if members else ""
         cards = []
-        for m in group.get("members", []):
+        for m in members:
             name_html = (
                 f'<a class="intern-name" href="{esc(m["url"])}" target="_blank" rel="noopener noreferrer">{esc(m["name"])}</a>'
                 if m.get("url")
                 else f'<span class="intern-name">{esc(m["name"])}</span>'
             )
-            outcome_html = (
-                f'<span class="intern-outcome">{esc(m["outcome"])}</span>' if m.get("outcome") else ""
-            )
+            badges = []
+            for p in m.get("papers", []):
+                badges.append(
+                    f'<a class="intern-paper-link" href="{esc(p["url"])}" target="_blank" rel="noopener noreferrer">'
+                    f'{PAPER_ICON}<span>{esc(p["label"])}</span>{EXTERNAL_ICON}</a>'
+                )
+            if m.get("status"):
+                badges.append(f'<span class="intern-status">{esc(m["status"])}</span>')
+            elif m.get("outcome"):
+                badges.append(f'<span class="intern-outcome">{esc(m["outcome"])}</span>')
+
+            footer_html = f'<div class="intern-badges">{"".join(badges)}</div>' if badges else ""
             cards.append(
                 f"""
                 <article class="intern-card">
                   {name_html}
                   <span class="intern-affil">{esc(m["affiliation"])}</span>
                   <p class="intern-topic">{esc(m["topic"])}</p>
-                  {outcome_html}
+                  {footer_html}
                 </article>"""
             )
         year_blocks.append(
             f"""
             <div class="intern-year-block">
               <h3 class="intern-year-label">Summer {esc(group["year"])}</h3>
-              <div class="intern-grid">
+              <div class="intern-grid{cols_cls}">
                 {"".join(cards)}
               </div>
             </div>"""

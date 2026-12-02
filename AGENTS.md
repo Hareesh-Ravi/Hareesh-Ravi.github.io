@@ -97,7 +97,7 @@ index.html            # Generated output served by GitHub Pages
 ### 3. Add a work role, intern, teaching course, or service venue
 - Edit `data/experience.yaml`:
   - **Work logos:** Put new logo images in `assets/images/logos/<org>.webp` (square or 4:3, <= 400 px wide) and reference `assets/images/logos/<org>.webp`. Built-in SVG marks are also available: `svg:adobe`, `svg:rutgers`, `svg:anna`.
-  - **Interns:** Add under `interns:` grouped by `year` (newest year first). Include `outcome` if a paper was published.
+  - **Interns:** Add under `interns:` grouped by `year` (newest year first). Use `papers: [{label, url}]` to attach clickable paper badges and `status: Under Review` for works currently under review.
   - **Hiring banner:** Toggle `hiring_banner.enabled: true/false` or edit text in `data/profile.yaml`.
 - Rebuild and validate.
 

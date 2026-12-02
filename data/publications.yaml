@@ -2,6 +2,110 @@
 # Categories: generative-ai | vision-language | forensics
 # Set selected: true to display in the default "Selected" view.
 publications:
+  - id: agentic-animation-2026
+    title: "Agentic Animation (Summer 2026 Research)"
+    authors:
+      - name: Aayush Verma
+        url: https://aayush-v.github.io/
+      - name: Hareesh Ravi
+        self: true
+      - name: et al.
+    venue: OpenReview 2026
+    year: 2026
+    category: generative-ai
+    selected: true
+    links:
+      pdf: https://openreview.net/pdf?id=Y6XRMzC7Vt
+      project: https://openreview.net/forum?id=Y6XRMzC7Vt
+
+  - id: qare-cvpr-2026
+    title: Towards Text-Guided Attribute-Disentangled Multimodal Representation Learning
+    authors:
+      - name: Yibing Wei
+        url: https://yibingwei-1.github.io/
+      - name: Sudeep Katakol
+      - name: Manuel Brack
+        url: https://ml-research.github.io/people/mbrack/index.html
+      - name: Jinhong Lin
+      - name: Haoyue Bai
+      - name: Yu-Teng Li
+      - name: Richard Zhang
+      - name: Eli Shechtman
+      - name: Hareesh Ravi
+        self: true
+      - name: Ajinkya Kale
+        url: https://www.linkedin.com/in/kaleajinkya/
+    venue: CVPR 2026 Findings
+    year: 2026
+    category: vision-language
+    selected: true
+    links:
+      pdf: https://openaccess.thecvf.com/content/CVPR2026F/papers/Wei_Towards_Text-Guided_Attribute-Disentangled_Multimodal_Representation_Learning_CVPRF_2026_paper.pdf
+      project: https://openaccess.thecvf.com/content/CVPR2026F/html/Wei_Towards_Text-Guided_Attribute-Disentangled_Multimodal_Representation_Learning_CVPRF_2026_paper.html
+    bibtex: |
+      @inproceedings{wei2026towards,
+        title     = {Towards Text-Guided Attribute-Disentangled Multimodal Representation Learning},
+        author    = {Wei, Yibing and Katakol, Sudeep and Brack, Manuel and Lin, Jinhong and Bai, Haoyue and Li, Yu-Teng and Zhang, Richard and Shechtman, Eli and Ravi, Hareesh and Kale, Ajinkya},
+        booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Findings},
+        pages     = {1883--1892},
+        year      = {2026}
+      }
+
+  - id: unifusion-2025
+    title: "UniFusion: Vision-Language Model as Unified Encoder in Image Generation"
+    authors:
+      - name: Yu-Teng Li
+      - name: Manuel Brack
+        url: https://ml-research.github.io/people/mbrack/index.html
+      - name: Sudeep Katakol
+      - name: Hareesh Ravi
+        self: true
+      - name: Ajinkya Kale
+        url: https://www.linkedin.com/in/kaleajinkya/
+    venue: arXiv Preprint 2025
+    year: 2025
+    category: generative-ai
+    selected: true
+    links:
+      pdf: https://arxiv.org/pdf/2510.12789.pdf
+      arxiv: https://arxiv.org/abs/2510.12789
+      project: https://thekevinli.github.io/unifusion/
+    bibtex: |
+      @article{li2025unifusion,
+        title   = {UniFusion: Vision-Language Model as Unified Encoder in Image Generation},
+        author  = {Li, Yu-Teng and Brack, Manuel and Katakol, Sudeep and Ravi, Hareesh and Kale, Ajinkya},
+        journal = {arXiv preprint arXiv:2510.12789},
+        year    = {2025}
+      }
+
+  - id: synthetic-captions-iccvw-2025
+    title: "How to Train your Text-to-Image Model: Evaluating Design Choices for Synthetic Training Captions"
+    authors:
+      - name: Manuel Brack
+        url: https://ml-research.github.io/people/mbrack/index.html
+      - name: Sudeep Katakol
+      - name: Felix Friedrich
+      - name: Patrick Schramowski
+      - name: Hareesh Ravi
+        self: true
+      - name: Kristian Kersting
+      - name: Ajinkya Kale
+        url: https://www.linkedin.com/in/kaleajinkya/
+    venue: ICCV Workshops 2025
+    year: 2025
+    category: generative-ai
+    selected: true
+    links:
+      pdf: https://arxiv.org/pdf/2506.16679.pdf
+      arxiv: https://arxiv.org/abs/2506.16679
+    bibtex: |
+      @inproceedings{brack2025how,
+        title     = {How to Train your Text-to-Image Model: Evaluating Design Choices for Synthetic Training Captions},
+        author    = {Brack, Manuel and Katakol, Sudeep and Friedrich, Felix and Schramowski, Patrick and Ravi, Hareesh and Kersting, Kristian and Kale, Ajinkya},
+        booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)},
+        year      = {2025}
+      }
+
   - id: gcdm-eccv-2024
     title: >-
       Enhanced Controllability of Diffusion Models via Feature Disentanglement and

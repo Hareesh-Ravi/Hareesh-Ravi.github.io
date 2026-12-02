@@ -123,6 +123,13 @@ def main() -> int:
         check_local_path(e.get("logo", ""), f"experience.education[{idx}].logo", errors, warnings)
         if e.get("url"):
             check_url(e["url"], f"experience.education[{idx}].url", errors)
+    for group in exp.get("interns", []):
+        yr = group.get("year")
+        for m in group.get("members", []):
+            if m.get("url"):
+                check_url(m["url"], f"experience.interns[{yr}][{m.get('name')}].url", errors)
+            for p in m.get("papers", []):
+                check_url(p.get("url", ""), f"experience.interns[{yr}][{m.get('name')}].papers", errors)
 
     # Generated index.html checks
     index_path = ROOT / "index.html"
