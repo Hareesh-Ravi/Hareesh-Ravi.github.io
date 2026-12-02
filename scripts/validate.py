@@ -30,6 +30,8 @@ def check_url(url: str, ctx: str, errors: list[str]) -> None:
     if not url or not isinstance(url, str):
         errors.append(f"{ctx}: empty or non-string URL")
         return
+    if url.strip().upper() == "TBD" or url.startswith("#"):
+        return
     if "http://http://" in url or "https://https://" in url:
         errors.append(f"{ctx}: malformed double protocol in URL: {url}")
     if "@" in url and not url.startswith("mailto:") and "http" not in url:

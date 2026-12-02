@@ -1,11 +1,11 @@
 # Chronological highlights (most recent first)
 items:
   - date: "2026"
-    tag: Latest
+    tag: Accepted
     text: >-
-      Released new work on **Agentic Animation** from our Summer 2026 internship with
-      [Aayush Verma](https://aayush-v.github.io/) on
-      [OpenReview](https://openreview.net/pdf?id=Y6XRMzC7Vt).
+      Our work on **Agentic Animation** from our Summer 2026 internship with
+      [Aayush Verma](https://aayush-v.github.io/) was accepted to the
+      **AABA4ET Workshop at NeurIPS 2026** (PDF TBD).
   - date: "Jun 2026"
     tag: Paper
     text: >-

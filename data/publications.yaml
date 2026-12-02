@@ -10,13 +10,12 @@ publications:
       - name: Hareesh Ravi
         self: true
       - name: et al.
-    venue: OpenReview 2026
+    venue: AABA4ET @ NeurIPS 2026 Workshop
     year: 2026
     category: generative-ai
     selected: true
     links:
-      pdf: https://openreview.net/pdf?id=Y6XRMzC7Vt
-      project: https://openreview.net/forum?id=Y6XRMzC7Vt
+      pdf: TBD
 
   - id: qare-cvpr-2026
     title: Towards Text-Guided Attribute-Disentangled Multimodal Representation Learning

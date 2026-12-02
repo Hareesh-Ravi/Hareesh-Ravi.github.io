@@ -106,8 +106,8 @@ interns:
         affiliation: Arizona State University
         topic: Agentic Animation
         papers:
-          - label: OpenReview Paper
-            url: https://openreview.net/pdf?id=Y6XRMzC7Vt
+          - label: AABA4ET @ NeurIPS 2026
+            url: "#pub-agentic-animation-2026"
   - year: 2025
     members:
       - name: Maitreya Jitendra Patel

@@ -356,9 +356,12 @@ def render_publications(pubs_data: dict[str, Any]) -> str:
         links = pub.get("links", {})
         actions = []
         if links.get("pdf"):
-            actions.append(
-                f'<a class="action-btn pdf" href="{esc(links["pdf"])}" target="_blank" rel="noopener noreferrer">PDF</a>'
-            )
+            if str(links["pdf"]).strip().upper() == "TBD":
+                actions.append('<span class="action-btn tbd" aria-disabled="true">PDF: TBD</span>')
+            else:
+                actions.append(
+                    f'<a class="action-btn pdf" href="{esc(links["pdf"])}" target="_blank" rel="noopener noreferrer">PDF</a>'
+                )
         if links.get("arxiv"):
             actions.append(
                 f'<a class="action-btn arxiv" href="{esc(links["arxiv"])}" target="_blank" rel="noopener noreferrer">arXiv</a>'
@@ -384,6 +387,7 @@ def render_publications(pubs_data: dict[str, Any]) -> str:
         cards.append(
             f"""
             <article class="pub-card{no_media_cls}"
+                     id="pub-{esc(pid)}"
                      data-selected="{"true" if pub.get("selected") else "false"}"
                      data-category="{esc(pub.get("category", ""))}"
                      data-search="{esc(search_blob)}">
@@ -553,10 +557,17 @@ def render_mentoring(profile: dict[str, Any], exp_data: dict[str, Any]) -> str:
             )
             badges = []
             for p in m.get("papers", []):
-                badges.append(
-                    f'<a class="intern-paper-link" href="{esc(p["url"])}" target="_blank" rel="noopener noreferrer">'
-                    f'{PAPER_ICON}<span>{esc(p["label"])}</span>{EXTERNAL_ICON}</a>'
-                )
+                purl = p["url"]
+                if purl.startswith("#"):
+                    badges.append(
+                        f'<a class="intern-paper-link" href="{esc(purl)}">'
+                        f'{PAPER_ICON}<span>{esc(p["label"])}</span></a>'
+                    )
+                else:
+                    badges.append(
+                        f'<a class="intern-paper-link" href="{esc(purl)}" target="_blank" rel="noopener noreferrer">'
+                        f'{PAPER_ICON}<span>{esc(p["label"])}</span>{EXTERNAL_ICON}</a>'
+                    )
             if m.get("status"):
                 badges.append(f'<span class="intern-status">{esc(m["status"])}</span>')
             elif m.get("outcome"):

@@ -1098,6 +1098,17 @@ button {
   border-color: var(--text-primary);
 }
 
+.action-btn.tbd {
+  background: var(--bg-subtle);
+  border-style: dashed;
+  border-color: var(--border-strong);
+  color: var(--text-muted);
+  cursor: default;
+}
+.action-btn.tbd:hover {
+  transform: none;
+}
+
 .pub-empty {
   text-align: center;
   padding: 36px 20px;
