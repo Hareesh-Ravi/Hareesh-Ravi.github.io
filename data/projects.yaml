@@ -3,7 +3,7 @@ projects:
   - id: firefly-5
     title: Adobe Firefly Image Model 5
     subtitle: High-fidelity text-to-image generation & prompt-based editing
-    role: Technical Lead
+    role: Tech Lead
     year: "2025"
     featured: false
     image: assets/images/projects/firefly5.webp
@@ -24,7 +24,7 @@ projects:
   - id: firefly-5-layered
     title: Layered Image Generation — Firefly Image Model 5
     subtitle: Context-aware layered image generation and editing (Demoed)
-    role: Technical Lead
+    role: Tech Lead
     year: "2025"
     featured: false
     image: assets/images/projects/firefly5_layered.webp
@@ -45,7 +45,7 @@ projects:
   - id: firefly-3
     title: Adobe Firefly Image Model 3
     subtitle: Next-generation text-to-image foundation model
-    role: Technical Lead
+    role: Tech Lead
     year: "2024"
     featured: false
     image: assets/images/projects/firefly3.webp
@@ -72,7 +72,7 @@ projects:
   - id: structure-match
     title: Structure Match — Firefly Image Model 2
     subtitle: Reference-guided spatial & layout control
-    role: Technical Lead
+    role: Patent & Lead Inventor
     year: "2024"
     featured: false
     image: assets/images/projects/firefly2_structure.webp
@@ -89,7 +89,7 @@ projects:
   - id: photo-controls
     title: Photographic & Content Type Control
     subtitle: Fine-grained camera, depth, and content conditioning
-    role: Co-Lead
+    role: Patent & Lead Inventor
     year: "2024"
     featured: false
     image: assets/images/projects/firefly2_photo.webp
@@ -127,7 +127,7 @@ projects:
   - id: firefly-2
     title: Adobe Firefly Image Model 2
     subtitle: Commercially safe text-to-image foundation model
-    role: Co-Technical Lead
+    role: Co-Tech Lead
     year: "2023"
     featured: false
     image: assets/images/projects/firefly2.webp
