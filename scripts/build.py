@@ -362,6 +362,10 @@ def render_publications(pubs_data: dict[str, Any]) -> str:
                 actions.append(
                     f'<a class="action-btn pdf" href="{esc(links["pdf"])}" target="_blank" rel="noopener noreferrer">PDF</a>'
                 )
+        if links.get("openreview"):
+            actions.append(
+                f'<a class="action-btn openreview" href="{esc(links["openreview"])}" target="_blank" rel="noopener noreferrer">OpenReview</a>'
+            )
         if links.get("arxiv"):
             actions.append(
                 f'<a class="action-btn arxiv" href="{esc(links["arxiv"])}" target="_blank" rel="noopener noreferrer">arXiv</a>'

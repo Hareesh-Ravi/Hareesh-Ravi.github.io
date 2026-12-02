@@ -61,7 +61,8 @@ index.html            # Generated output served by GitHub Pages
      image: assets/images/papers/<paper-id>.webp   # optional
      image_alt: Short description of the figure
      links:
-       pdf: https://...
+       pdf: https://...             # or TBD for upcoming camera-ready PDFs
+       openreview: https://openreview.net/forum?id=... # optional
        arxiv: https://arxiv.org/abs/...
        code: https://github.com/... # optional
        project: https://...         # optional

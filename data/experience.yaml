@@ -139,8 +139,8 @@ interns:
         papers:
           - label: ICCVW 2025 (Captions)
             url: https://arxiv.org/abs/2506.16679
-          - label: UniFusion (arXiv 2025)
-            url: https://arxiv.org/abs/2510.12789
+          - label: MM Intelligence @ ICLR 2026 (UniFusion)
+            url: https://openreview.net/forum?id=V9l4tDFYjf
       - name: Xianghao Kong
         url: https://kxh001.github.io/
         affiliation: UC Riverside

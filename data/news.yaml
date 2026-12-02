@@ -11,11 +11,14 @@ items:
     text: >-
       **QARE** (*Towards Text-Guided Attribute-Disentangled Multimodal Representation Learning*)
       with [Yibing Wei](https://yibingwei-1.github.io/) accepted to **CVPR 2026 Findings**.
-  - date: "Oct 2025"
-    tag: Preprint
+  - date: "Apr 2026"
+    tag: Accepted
     text: >-
-      Released **UniFusion** (*Vision-Language Model as Unified Encoder in Image Generation*) on
-      [arXiv](https://arxiv.org/abs/2510.12789) and [project page](https://thekevinli.github.io/unifusion/).
+      **UniFusion** (*Vision-Language Model as Unified Encoder in Image Generation and Editing*)
+      was accepted to the **Multimodal Intelligence Workshop at ICLR 2026**
+      ([OpenReview](https://openreview.net/forum?id=V9l4tDFYjf),
+      [arXiv](https://arxiv.org/abs/2510.12789),
+      [project page](https://thekevinli.github.io/unifusion/)).
   - date: "Oct 2025"
     tag: Paper
     text: >-

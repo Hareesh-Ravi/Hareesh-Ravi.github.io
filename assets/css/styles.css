@@ -1081,12 +1081,14 @@ button {
 }
 
 .action-btn.arxiv,
+.action-btn.openreview,
 .action-btn.project {
   background: var(--green-soft);
   border-color: rgba(15, 118, 110, 0.24);
   color: var(--green);
 }
 .action-btn.arxiv:hover,
+.action-btn.openreview:hover,
 .action-btn.project:hover {
   background: var(--green);
   color: #FFFFFF;

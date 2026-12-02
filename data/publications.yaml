@@ -38,6 +38,8 @@ publications:
     year: 2026
     category: vision-language
     selected: true
+    image: assets/images/papers/qare_cvpr_2026.webp
+    image_alt: Overview of QARE showing query-conditioned attribute-disentangled retrieval compared to VLM2Vec
     links:
       pdf: https://openaccess.thecvf.com/content/CVPR2026F/papers/Wei_Towards_Text-Guided_Attribute-Disentangled_Multimodal_Representation_Learning_CVPRF_2026_paper.pdf
       project: https://openaccess.thecvf.com/content/CVPR2026F/html/Wei_Towards_Text-Guided_Attribute-Disentangled_Multimodal_Representation_Learning_CVPRF_2026_paper.html
@@ -50,8 +52,8 @@ publications:
         year      = {2026}
       }
 
-  - id: unifusion-2025
-    title: "UniFusion: Vision-Language Model as Unified Encoder in Image Generation"
+  - id: unifusion-iclrw-2026
+    title: "UniFusion: Vision-Language Model as Unified Encoder in Image Generation and Editing"
     authors:
       - name: Yu-Teng Li
       - name: Manuel Brack
@@ -61,20 +63,23 @@ publications:
         self: true
       - name: Ajinkya Kale
         url: https://www.linkedin.com/in/kaleajinkya/
-    venue: arXiv Preprint 2025
-    year: 2025
+    venue: MM Intelligence @ ICLR 2026 Workshop
+    year: 2026
     category: generative-ai
     selected: true
+    image: assets/images/papers/unifusion_iclrw_2026.webp
+    image_alt: UniFusion architecture using a frozen Vision-Language Model with Layerwise Attention Pooling to condition a Diffusion Transformer
     links:
       pdf: https://arxiv.org/pdf/2510.12789.pdf
+      openreview: https://openreview.net/forum?id=V9l4tDFYjf
       arxiv: https://arxiv.org/abs/2510.12789
       project: https://thekevinli.github.io/unifusion/
     bibtex: |
-      @article{li2025unifusion,
-        title   = {UniFusion: Vision-Language Model as Unified Encoder in Image Generation},
-        author  = {Li, Yu-Teng and Brack, Manuel and Katakol, Sudeep and Ravi, Hareesh and Kale, Ajinkya},
-        journal = {arXiv preprint arXiv:2510.12789},
-        year    = {2025}
+      @inproceedings{li2026unifusion,
+        title     = {UniFusion: Vision-Language Model as Unified Encoder in Image Generation and Editing},
+        author    = {Li, Yu-Teng and Brack, Manuel and Katakol, Sudeep and Ravi, Hareesh and Kale, Ajinkya},
+        booktitle = {ICLR 2026 Workshop on Multimodal Intelligence: Next Token Prediction \& Beyond},
+        year      = {2026}
       }
 
   - id: synthetic-captions-iccvw-2025
@@ -94,6 +99,8 @@ publications:
     year: 2025
     category: generative-ai
     selected: true
+    image: assets/images/papers/captions_iccvw_2025.webp
+    image_alt: Qualitative comparison of text-to-image models trained on different synthetic caption distributions
     links:
       pdf: https://arxiv.org/pdf/2506.16679.pdf
       arxiv: https://arxiv.org/abs/2506.16679
