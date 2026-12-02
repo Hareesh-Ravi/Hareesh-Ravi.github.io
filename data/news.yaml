@@ -1,4 +1,4 @@
-# Chronological highlights (most recent first)
+# Chronological highlights from the past ~1.5 years (most recent first)
 items:
   - date: "2026"
     tag: Accepted
@@ -29,13 +29,3 @@ items:
     text: >-
       Our synthetic training captions study with [Manuel Brack](https://ml-research.github.io/people/mbrack/index.html)
       appeared at **ICCV Workshops 2025** ([arXiv](https://arxiv.org/abs/2506.16679)).
-  - date: "Jul 2024"
-    tag: Paper
-    text: >-
-      Our paper on enhanced controllability of diffusion models with
-      [Wonwoong Cho](https://wonwoongcho.github.io/) was accepted to **ECCV 2024**.
-  - date: "Apr 2024"
-    tag: Release
-    text: >-
-      Launched **Adobe Firefly Image Model 3**, where I served as Technical Lead for core
-      architecture, training, and inference improvements.

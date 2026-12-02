@@ -169,17 +169,34 @@ def render_hero(profile: dict[str, Any], news: dict[str, Any]) -> str:
             f'<a class="{cls}" href="{esc(url)}"{ext}>{icon}<span>{esc(s["label"])}</span></a>'
         )
 
-    news_cards = []
+    hiring = profile.get("hiring_banner", {})
+    hiring_html = ""
+    if hiring.get("enabled"):
+        hiring_html = f"""
+        <div class="hiring-callout" aria-label="Internship opportunities">
+          <div class="hiring-copy">
+            <h3>{esc(hiring["title"])}</h3>
+            <p>{render_inline_md(hiring["body"])}</p>
+          </div>
+          <div class="hiring-actions">
+            <a class="social-pill primary" href="mailto:{esc(hiring["email"])}">
+              {SOCIAL_ICONS["email"]}<span>Email CV</span>
+            </a>
+            <a class="social-pill" href="{esc(hiring["linkedin"])}" target="_blank" rel="noopener noreferrer">
+              {SOCIAL_ICONS["linkedin"]}<span>LinkedIn</span>
+            </a>
+          </div>
+        </div>"""
+
+    news_rows = []
     for item in news.get("items", []):
-        news_cards.append(
+        news_rows.append(
             f"""
-            <article class="news-card">
-              <div class="news-meta">
-                <span class="news-date">{esc(item["date"])}</span>
-                <span class="news-tag">{esc(item.get("tag", "Update"))}</span>
-              </div>
+            <li class="news-row">
+              <span class="news-date">{esc(item["date"])}</span>
+              <span class="news-tag">{esc(item.get("tag", "Update"))}</span>
               <p class="news-text">{render_inline_md(item["text"])}</p>
-            </article>"""
+            </li>"""
         )
 
     return f"""
@@ -215,13 +232,16 @@ def render_hero(profile: dict[str, Any], news: dict[str, Any]) -> str:
           </aside>
         </div>
 
+        {hiring_html}
+
         <div class="news-strip" aria-label="Recent highlights">
           <div class="news-strip-header">
             <h2 class="news-strip-title">Recent Highlights</h2>
+            <span class="news-strip-note">Past 18 months &middot; newest first</span>
           </div>
-          <div class="news-grid">
-            {"".join(news_cards)}
-          </div>
+          <ul class="news-list">
+            {"".join(news_rows)}
+          </ul>
         </div>
       </div>
     </section>"""
@@ -281,7 +301,7 @@ def render_projects(projects_data: dict[str, Any]) -> str:
             </p>
           </div>
         </div>
-        <div class="projects-grid">
+        <div class="projects-list">
           {"".join(cards)}
         </div>
       </div>
@@ -517,11 +537,11 @@ def render_experience(exp_data: dict[str, Any]) -> str:
             <h2 class="section-title">Experience &amp; Education</h2>
           </div>
         </div>
-        <div class="experience-grid">
+        <div class="experience-list">
           {"".join(work_cards)}
         </div>
         <h3 class="subsection-heading">Education</h3>
-        <div class="education-grid">
+        <div class="education-list">
           {"".join(edu_cards)}
         </div>
       </div>
@@ -529,30 +549,10 @@ def render_experience(exp_data: dict[str, Any]) -> str:
 
 
 def render_mentoring(profile: dict[str, Any], exp_data: dict[str, Any]) -> str:
-    hiring = profile.get("hiring_banner", {})
-    callout_html = ""
-    if hiring.get("enabled"):
-        callout_html = f"""
-        <div class="hiring-callout">
-          <div>
-            <h3>{esc(hiring["title"])}</h3>
-            <p>{esc(hiring["body"])}</p>
-          </div>
-          <div class="hiring-actions">
-            <a class="social-pill primary" href="mailto:{esc(hiring["email"])}">
-              {SOCIAL_ICONS["email"]}<span>Email CV</span>
-            </a>
-            <a class="social-pill" href="{esc(hiring["linkedin"])}" target="_blank" rel="noopener noreferrer">
-              {SOCIAL_ICONS["linkedin"]}<span>LinkedIn</span>
-            </a>
-          </div>
-        </div>"""
-
     year_blocks = []
     for group in exp_data.get("interns", []):
         members = group.get("members", [])
-        cols_cls = f" cols-{min(len(members), 4)}" if members else ""
-        cards = []
+        rows = []
         for m in members:
             name_html = (
                 f'<a class="intern-name" href="{esc(m["url"])}" target="_blank" rel="noopener noreferrer">{esc(m["name"])}</a>'
@@ -577,23 +577,27 @@ def render_mentoring(profile: dict[str, Any], exp_data: dict[str, Any]) -> str:
             elif m.get("outcome"):
                 badges.append(f'<span class="intern-outcome">{esc(m["outcome"])}</span>')
 
-            footer_html = f'<div class="intern-badges">{"".join(badges)}</div>' if badges else ""
-            cards.append(
+            footer_html = f'<div class="intern-badges">{"".join(badges)}</div>' if badges else '<div class="intern-badges"></div>'
+            rows.append(
                 f"""
-                <article class="intern-card">
-                  {name_html}
-                  <span class="intern-affil">{esc(m["affiliation"])}</span>
+                <li class="intern-row">
+                  <div class="intern-person">
+                    {name_html}
+                    <span class="intern-affil">{esc(m["affiliation"])}</span>
+                  </div>
                   <p class="intern-topic">{esc(m["topic"])}</p>
                   {footer_html}
-                </article>"""
+                </li>"""
             )
         year_blocks.append(
             f"""
             <div class="intern-year-block">
-              <h3 class="intern-year-label">Summer {esc(group["year"])}</h3>
-              <div class="intern-grid{cols_cls}">
-                {"".join(cards)}
+              <div class="intern-year-header">
+                <h3 class="intern-year-label">Summer {esc(group["year"])}</h3>
               </div>
+              <ul class="intern-list">
+                {"".join(rows)}
+              </ul>
             </div>"""
         )
 
@@ -605,12 +609,13 @@ def render_mentoring(profile: dict[str, Any], exp_data: dict[str, Any]) -> str:
             <p class="section-eyebrow">Research Mentorship</p>
             <h2 class="section-title">Internships &amp; Mentoring</h2>
             <p class="section-subtitle">
-              PhD research interns I have mentored on generative modeling, controllable synthesis, and representation learning.
+              PhD research interns I have mentored on generative modeling, controllable synthesis, and representation learning (newest first).
             </p>
           </div>
         </div>
-        {callout_html}
-        {"".join(year_blocks)}
+        <div class="intern-cohorts">
+          {"".join(year_blocks)}
+        </div>
       </div>
     </section>"""
 
@@ -652,18 +657,18 @@ def render_teaching_service(exp_data: dict[str, Any]) -> str:
             <h2 class="section-title">Teaching &amp; Academic Service</h2>
           </div>
         </div>
-        <div class="split-grid">
-          <div class="panel-card">
-            <h3 class="panel-title">Teaching Experience</h3>
-            <ul class="teaching-list">
-              {"".join(teaching_items)}
-            </ul>
-          </div>
+        <div class="service-stack">
           <div class="panel-card">
             <h3 class="panel-title">Program Committee &amp; Reviewing</h3>
             <div class="service-list">
               {"".join(service_rows)}
             </div>
+          </div>
+          <div class="panel-card">
+            <h3 class="panel-title">Teaching Experience</h3>
+            <ul class="teaching-list">
+              {"".join(teaching_items)}
+            </ul>
           </div>
         </div>
       </div>

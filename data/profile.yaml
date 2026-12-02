@@ -62,8 +62,9 @@ hiring_banner:
   enabled: true
   title: Open for Summer PhD Research Interns
   body: >-
-    We are always on the lookout for summer PhD research interns working on
+    We are always looking for summer PhD research interns working on
     text-to-image generation, interactive and multi-turn editing, and multimodal models.
-    Reach out via email or LinkedIn with your CV if you are interested.
+    [Look here for some of our past internship works and what they have led to](#mentoring),
+    or reach out via email or LinkedIn with your CV if you are interested.
   email: haravi@adobe.com
   linkedin: https://www.linkedin.com/in/rhareesh/

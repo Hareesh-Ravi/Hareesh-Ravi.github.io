@@ -1,4 +1,4 @@
-# Industry and applied research projects (displayed in order; featured: true spans full width)
+# Industry and applied research projects (strictly reverse chronological; featured: true highlights the lead project)
 projects:
   - id: firefly-5-layered
     title: Layered Image Generation — Firefly Image Model 5
@@ -49,28 +49,6 @@ projects:
       - label: PCMag
         url: https://www.pcmag.com/reviews/adobe-firefly
 
-  - id: style-match
-    title: Style Match — Firefly Image Model 2
-    subtitle: Zero-shot stylized image generation
-    role: Patent & Lead Inventor
-    year: "2023"
-    featured: false
-    image: assets/images/projects/firefly2_style.webp
-    image_alt: Style Match examples transferring visual style from reference images in Adobe Firefly
-    summary: >-
-      State-of-the-art zero-shot stylized image generation conditioned on both a text
-      prompt and a style reference image, shipped in Adobe Firefly Image Model 2. Powered
-      by my patent on zero-shot stylized image generation for diffusion models.
-    links:
-      - label: Adobe HelpX
-        url: https://helpx.adobe.com/in/firefly/using/style-match.html
-      - label: TechCrunch
-        url: https://techcrunch.com/2023/10/10/adobe-firefly-can-now-generate-more-realistic-images/
-      - label: CG Channel
-        url: https://www.cgchannel.com/2023/10/adobe-launches-new-image-2-ai-model-in-firefly/
-      - label: AI Business
-        url: https://aibusiness.com/nlp/adobe-rolls-out-firefly-2-embeds-ai-across-its-apps
-
   - id: structure-match
     title: Structure Match — Firefly Image Model 2
     subtitle: Reference-guided spatial & layout control
@@ -103,6 +81,28 @@ projects:
     links:
       - label: Adobe Release Notes
         url: https://helpx.adobe.com/firefly/using/whats-new/2024.html
+
+  - id: style-match
+    title: Style Match — Firefly Image Model 2
+    subtitle: Zero-shot stylized image generation
+    role: Patent & Lead Inventor
+    year: "2023"
+    featured: false
+    image: assets/images/projects/firefly2_style.webp
+    image_alt: Style Match examples transferring visual style from reference images in Adobe Firefly
+    summary: >-
+      State-of-the-art zero-shot stylized image generation conditioned on both a text
+      prompt and a style reference image, shipped in Adobe Firefly Image Model 2. Powered
+      by my patent on zero-shot stylized image generation for diffusion models.
+    links:
+      - label: Adobe HelpX
+        url: https://helpx.adobe.com/in/firefly/using/style-match.html
+      - label: TechCrunch
+        url: https://techcrunch.com/2023/10/10/adobe-firefly-can-now-generate-more-realistic-images/
+      - label: CG Channel
+        url: https://www.cgchannel.com/2023/10/adobe-launches-new-image-2-ai-model-in-firefly/
+      - label: AI Business
+        url: https://aibusiness.com/nlp/adobe-rolls-out-firefly-2-embeds-ai-across-its-apps
 
   - id: firefly-2
     title: Adobe Firefly Image Model 2
