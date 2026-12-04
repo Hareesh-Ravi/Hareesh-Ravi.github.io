@@ -1,0 +1,191 @@
+# US Patents and published patent applications (reverse chronological; Issued first, then Filed)
+more_note: "... and 12 additional patents approved / in filing."
+
+patents:
+  - title: Modality Specific Learnable Attention for Multi-Conditioned Diffusion Models
+    inventors:
+      - name: Ravi, H.
+        self: true
+      - name: Misraa, A. K.
+      - name: Kale, A.
+    number: US Patent 12,749,293
+    status: Issued
+
+  - title: Semantic Mixing and Style Transfer Utilizing a Composable Diffusion Neural Network
+    inventors:
+      - name: Ravi, H.
+        self: true
+      - name: Kelkar, S.
+      - name: Kale, A.
+    number: US Patent 12,694,484
+    status: Issued
+
+  - title: Encoding Image Values Through Attribute Conditioning
+    inventors:
+      - name: Kelkar, S.
+      - name: Ravi, H.
+        self: true
+      - name: Tambi, R.
+      - name: Kale, A.
+    number: US Patent 12,675,975
+    status: Issued
+
+  - title: Color Conditioned Diffusion Prior
+    inventors:
+      - name: Aggarwal, P.
+      - name: Marri, N.
+      - name: Harikumar, M.
+      - name: Kelkar, S.
+      - name: Ravi, H.
+        self: true
+      - name: Kale, A.
+    number: US Patent 12,586,271
+    status: Issued
+
+  - title: Controllable Diffusion Model
+    inventors:
+      - name: Cho, W.
+      - name: Ravi, H.
+        self: true
+      - name: Harikumar, M.
+      - name: Khuc, V.
+      - name: Singh, K. K.
+      - name: Lu, J.
+      - name: Kale, A.
+    number: US Patent 12,555,288
+    status: Issued
+
+  - title: Utilizing a Diffusion Neural Network for Mask Aware Image and Typography Editing
+    inventors:
+      - name: Aggarwal, P.
+      - name: Ravi, H.
+        self: true
+      - name: Harikumar, M.
+      - name: Kale, A.
+      - name: Chen, F.
+      - name: Marri, N.
+    number: US Patent 12,536,722
+    status: Issued
+
+  - title: Utilizing a Diffusion Prior Neural Network for Text Guided Digital Image Editing
+    inventors:
+      - name: Ravi, H.
+        self: true
+      - name: Kelkar, S.
+      - name: Harikumar, M.
+      - name: Kale, A.
+    number: US Patent 12,530,822
+    status: Issued
+
+  - title: Preset Style Transfer
+    inventors:
+      - name: Ravi, H.
+        self: true
+      - name: Harikumar, M.
+      - name: Kale, A.
+    number: US Patent 12,406,334
+    status: Issued
+
+  - title: Negative Prompting Image Generation Models with Attention Composition
+    inventors:
+      - name: Khodadadeh, S.
+      - name: Kalarot, R.
+      - name: Ravi, H.
+        self: true
+    number: US Patent App. 18/957,769
+    status: Filed
+
+  - title: Reference Image Structure Match Using Diffusion Models
+    inventors:
+      - name: Kelkar, S.
+      - name: Chen, F.
+      - name: Ravi, H.
+        self: true
+      - name: Zhang, Z.
+      - name: Kale, A.
+      - name: Lin, Z.
+    number: US Patent App. 18/947,959
+    status: Filed
+
+  - title: Spatially Aware Color Conditioning for Diffusion Neural Networks
+    inventors:
+      - name: Lungu-Stan, V. C.
+      - name: Ravi, H.
+        self: true
+      - name: Kelkar, S.
+      - name: Mironica, I.
+    number: US Patent App. 18/925,604
+    status: Filed
+
+  - title: Zero Shot Content Customization and Composition
+    inventors:
+      - name: Aggarwal, P.
+      - name: Misraa, A. K.
+      - name: Zhang, H.
+      - name: Kim, S. Y.
+      - name: Xiong, W.
+      - name: Ravi, H.
+        self: true
+      - name: Shi, J.
+      - name: et al.
+    number: US Patent App. 18/913,107
+    status: Filed
+
+  - title: Style-Based Image Generation
+    inventors:
+      - name: Chen, F.
+      - name: Harikumar, M.
+      - name: Kale, A.
+      - name: Ravi, H.
+        self: true
+      - name: Marri, N.
+    number: US Patent App. 18/903,151
+    status: Filed
+
+  - title: Adjustable Visual Intensity for Image Generation
+    inventors:
+      - name: Ravi, H.
+        self: true
+      - name: Kale, A.
+    number: US Patent App. 18/823,857
+    status: Filed
+
+  - title: Style Matching Using Layer-Wise Masks
+    inventors:
+      - name: Ravi, H.
+        self: true
+      - name: Ramesh, A.
+      - name: Zhang, X.
+      - name: Chen, F.
+      - name: Guo, H.
+      - name: Marri, N.
+      - name: Kale, A.
+    number: US Patent App. 18/816,765
+    status: Filed
+
+  - title: Custom Image and Concept Combiner Using Diffusion Models
+    inventors:
+      - name: Aggarwal, P.
+      - name: Harikumar, M.
+      - name: Ravi, H.
+        self: true
+      - name: Kale, A.
+    number: US Patent App. 18/595,096
+    status: Filed
+
+  - title: Selectively Conditioning Layers of a Neural Network with Stylization Prompts for Digital Image Generation
+    inventors:
+      - name: Ravi, H.
+        self: true
+      - name: Kelkar, S.
+      - name: Kale, A.
+    number: US Patent App. 18/459,186
+    status: Filed
+
+  - title: Abstract Background Generation
+    inventors:
+      - name: Ravi, H.
+        self: true
+      - name: Kale, A.
+    number: US Patent App. 18/312,246
+    status: Filed

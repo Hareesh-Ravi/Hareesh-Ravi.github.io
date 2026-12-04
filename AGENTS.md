@@ -17,6 +17,7 @@ data/
   news.yaml           # Recent highlights shown under the hero
   projects.yaml       # Industry / Adobe Firefly projects
   publications.yaml   # All papers (selected + full list, filters, inline BibTeX)
+  patents.yaml        # Issued US patents, published applications, and additional filings note
   experience.yaml     # Work experience, education, interns, teaching, academic service
 assets/
   css/styles.css      # Fluid full-width responsive theme (light + dark mode)

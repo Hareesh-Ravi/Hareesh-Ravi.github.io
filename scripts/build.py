@@ -456,6 +456,56 @@ def render_publications(pubs_data: dict[str, Any]) -> str:
     </section>"""
 
 
+def render_patents(patents_data: dict[str, Any]) -> str:
+    patents = patents_data.get("patents", [])
+    issued_count = sum(1 for p in patents if str(p.get("status", "")).lower() == "issued")
+    filed_count = sum(1 for p in patents if str(p.get("status", "")).lower() != "issued")
+    more_note = patents_data.get("more_note", "")
+
+    rows = []
+    for pat in patents:
+        status = pat.get("status", "Filed")
+        status_cls = "issued" if str(status).lower() == "issued" else "filed"
+        rows.append(
+            f"""
+            <li class="patent-row">
+              <div class="patent-main">
+                <h3 class="patent-title">{esc(pat["title"])}</h3>
+                <p class="patent-inventors">{render_authors(pat.get("inventors", []))}</p>
+              </div>
+              <div class="patent-meta">
+                <span class="patent-number">{esc(pat["number"])}</span>
+                <span class="patent-status {status_cls}">{esc(status)}</span>
+              </div>
+            </li>"""
+        )
+
+    more_html = (
+        f'<p class="patents-more">{esc(more_note)}</p>' if more_note else ""
+    )
+
+    return f"""
+    <section id="patents" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Intellectual Property</p>
+            <h2 class="section-title">Patents</h2>
+            <p class="section-subtitle">
+              {issued_count} issued US patents, {filed_count} published patent applications, and additional filings in generative image modeling and controllable editing.
+            </p>
+          </div>
+        </div>
+        <div class="patents-panel">
+          <ul class="patent-list">
+            {"".join(rows)}
+          </ul>
+          {more_html}
+        </div>
+      </div>
+    </section>"""
+
+
 def render_experience(exp_data: dict[str, Any]) -> str:
     work_cards = []
     for idx, item in enumerate(exp_data.get("work", [])):
@@ -696,6 +746,7 @@ def build_html() -> str:
     news = load_yaml("news.yaml")
     projects = load_yaml("projects.yaml")
     publications = load_yaml("publications.yaml")
+    patents = load_yaml("patents.yaml")
     experience = load_yaml("experience.yaml")
     year_now = datetime.date.today().year
 
@@ -711,6 +762,7 @@ def build_html() -> str:
         ("#about", "About"),
         ("#projects", "Projects"),
         ("#publications", "Publications"),
+        ("#patents", "Patents"),
         ("#experience", "Experience"),
         ("#mentoring", "Mentoring"),
         ("#service", "Service"),
@@ -790,6 +842,7 @@ def build_html() -> str:
     {render_hero(profile, news)}
     {render_projects(projects)}
     {render_publications(publications)}
+    {render_patents(patents)}
     {render_experience(experience)}
     {render_mentoring(profile, experience)}
     {render_teaching_service(experience)}

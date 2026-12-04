@@ -61,6 +61,7 @@ def main() -> int:
     news = load_yaml("news.yaml")
     projects = load_yaml("projects.yaml")
     pubs = load_yaml("publications.yaml")
+    patents = load_yaml("patents.yaml")
     exp = load_yaml("experience.yaml")
 
     # Profile
@@ -116,6 +117,14 @@ def main() -> int:
             else:
                 check_url(v, f"publications[{pid}].links.{k}", errors)
 
+    # Patents
+    for idx, pat in enumerate(patents.get("patents", [])):
+        for req in ("title", "inventors", "number", "status"):
+            if not pat.get(req):
+                errors.append(f"patents.yaml[{idx}]: missing '{req}'")
+        if pat.get("status") not in {"Issued", "Filed"}:
+            errors.append(f"patents.yaml[{idx}]: unexpected status '{pat.get('status')}'")
+
     # Experience & Education
     for idx, w in enumerate(exp.get("work", [])):
         check_local_path(w.get("logo", ""), f"experience.work[{idx}].logo", errors, warnings)
@@ -170,6 +179,7 @@ def main() -> int:
     print(
         f"OK: validated {len(projects.get('projects', []))} projects, "
         f"{len(pubs.get('publications', []))} publications, "
+        f"{len(patents.get('patents', []))} patents, "
         f"{len(exp.get('work', []))} work roles, "
         f"{len(exp.get('education', []))} education entries, and index.html."
     )
