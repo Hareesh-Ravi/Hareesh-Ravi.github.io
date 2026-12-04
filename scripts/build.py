@@ -492,7 +492,7 @@ def render_patents(patents_data: dict[str, Any]) -> str:
             <p class="section-eyebrow">Intellectual Property</p>
             <h2 class="section-title">Patents</h2>
             <p class="section-subtitle">
-              {issued_count} issued US patents, {filed_count} published patent applications, and additional filings in generative image modeling and controllable editing.
+              {issued_count} issued US patents, {filed_count} filed patent applications, and additional filings in generative image modeling and controllable editing.
             </p>
           </div>
         </div>
