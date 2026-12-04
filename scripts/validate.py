@@ -41,7 +41,8 @@ def check_url(url: str, ctx: str, errors: list[str]) -> None:
 def check_local_path(rel_path: str, ctx: str, errors: list[str], warnings: list[str]) -> None:
     if rel_path in VALID_SVG_BADGES:
         return
-    p = ROOT / rel_path
+    clean_path = rel_path.split("?", 1)[0].split("#", 1)[0]
+    p = ROOT / clean_path
     if not p.exists():
         errors.append(f"{ctx}: missing local file '{rel_path}'")
         return

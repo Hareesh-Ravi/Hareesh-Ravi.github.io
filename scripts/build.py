@@ -8,6 +8,7 @@ Usage:
 from __future__ import annotations
 
 import datetime
+import hashlib
 import html
 import re
 from pathlib import Path
@@ -160,7 +161,13 @@ def render_hero(profile: dict[str, Any], news: dict[str, Any]) -> str:
     for s in profile.get("socials", []):
         icon = SOCIAL_ICONS.get(s["id"], "")
         url = s["url"]
-        ext = ' target="_blank" rel="noopener noreferrer"' if url.startswith("http") or url.endswith(".pdf") else ""
+        is_pdf = url.split("?", 1)[0].endswith(".pdf")
+        if is_pdf and not url.startswith("http"):
+            pdf_file = ROOT / url.split("?", 1)[0]
+            if pdf_file.exists():
+                digest = hashlib.sha256(pdf_file.read_bytes()).hexdigest()[:8]
+                url = f'{url.split("?", 1)[0]}?v={digest}'
+        ext = ' target="_blank" rel="noopener noreferrer"' if url.startswith("http") or is_pdf else ""
         social_pills.append(
             f'<a class="social-pill" href="{esc(url)}"{ext}>{icon}<span>{esc(s["label"])}</span></a>'
         )
