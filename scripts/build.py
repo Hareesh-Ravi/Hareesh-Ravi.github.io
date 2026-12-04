@@ -462,25 +462,26 @@ def render_patents(patents_data: dict[str, Any]) -> str:
     filed_count = sum(1 for p in patents if str(p.get("status", "")).lower() != "issued")
     more_note = patents_data.get("more_note", "")
 
-    rows = []
+    cards = []
     for pat in patents:
         status = pat.get("status", "Filed")
         status_cls = "issued" if str(status).lower() == "issued" else "filed"
-        rows.append(
+        cards.append(
             f"""
-            <li class="patent-row">
-              <span class="patent-status {status_cls}">{esc(status)}</span>
-              <span class="patent-number">{esc(pat["number"])}</span>
-              <p class="patent-line">
-                <strong class="patent-title">{esc(pat["title"])}</strong>
-                <span class="patent-sep" aria-hidden="true">&mdash;</span>
-                <span class="patent-inventors">{render_authors(pat.get("inventors", []))}</span>
-              </p>
-            </li>"""
+            <article class="patent-card {status_cls}">
+              <div class="patent-head">
+                <h3 class="patent-title">{esc(pat["title"])}</h3>
+                <span class="patent-status {status_cls}">{esc(status)}</span>
+              </div>
+              <div class="patent-sub">
+                <span class="venue-badge patent-number">{esc(pat["number"])}</span>
+                <p class="patent-inventors">{render_authors(pat.get("inventors", []))}</p>
+              </div>
+            </article>"""
         )
 
     more_html = (
-        f'<p class="patents-more">{esc(more_note)}</p>' if more_note else ""
+        f'<div class="patent-more-card">{esc(more_note)}</div>' if more_note else ""
     )
 
     return f"""
@@ -495,10 +496,8 @@ def render_patents(patents_data: dict[str, Any]) -> str:
             </p>
           </div>
         </div>
-        <div class="patents-panel">
-          <ul class="patent-list">
-            {"".join(rows)}
-          </ul>
+        <div class="patent-list">
+          {"".join(cards)}
           {more_html}
         </div>
       </div>
