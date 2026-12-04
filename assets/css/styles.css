@@ -1138,7 +1138,7 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 60px;
+  min-width: 64px;
   font-family: var(--font-mono);
   font-size: 0.7rem;
   font-weight: 600;
@@ -1161,9 +1161,30 @@ button {
 
 .patent-sub {
   display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 14px;
+}
+
+.patent-meta-inline {
+  display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 6px 10px;
+  min-width: 0;
+}
+
+.patent-pdf-btn {
+  flex-shrink: 0;
+  min-width: 64px;
+  justify-content: center;
+  padding: 3px 9px;
+  font-size: 0.72rem;
+}
+
+.patent-pdf-btn svg {
+  width: 12px;
+  height: 12px;
 }
 
 .patent-number {

@@ -124,6 +124,8 @@ def main() -> int:
                 errors.append(f"patents.yaml[{idx}]: missing '{req}'")
         if pat.get("status") not in {"Issued", "Filed"}:
             errors.append(f"patents.yaml[{idx}]: unexpected status '{pat.get('status')}'")
+        if pat.get("url"):
+            check_url(pat["url"], f"patents.yaml[{idx}].url", errors)
 
     # Experience & Education
     for idx, w in enumerate(exp.get("work", [])):

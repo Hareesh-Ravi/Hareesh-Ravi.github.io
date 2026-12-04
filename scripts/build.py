@@ -466,6 +466,14 @@ def render_patents(patents_data: dict[str, Any]) -> str:
     for pat in patents:
         status = pat.get("status", "Filed")
         status_cls = "issued" if str(status).lower() == "issued" else "filed"
+        pdf_btn = ""
+        if pat.get("url"):
+            pdf_btn = (
+                f'<a class="action-btn pdf patent-pdf-btn" href="{esc(pat["url"])}" '
+                f'target="_blank" rel="noopener noreferrer" '
+                f'aria-label="View patent PDF for {esc(pat["title"])}">'
+                f'{PAPER_ICON}<span>PDF</span></a>'
+            )
         cards.append(
             f"""
             <article class="patent-card {status_cls}">
@@ -474,8 +482,11 @@ def render_patents(patents_data: dict[str, Any]) -> str:
                 <span class="patent-status {status_cls}">{esc(status)}</span>
               </div>
               <div class="patent-sub">
-                <span class="venue-badge patent-number">{esc(pat["number"])}</span>
-                <p class="patent-inventors">{render_authors(pat.get("inventors", []))}</p>
+                <div class="patent-meta-inline">
+                  <span class="venue-badge patent-number">{esc(pat["number"])}</span>
+                  <p class="patent-inventors">{render_authors(pat.get("inventors", []))}</p>
+                </div>
+                {pdf_btn}
               </div>
             </article>"""
         )

@@ -1,4 +1,4 @@
-# US Patents and published patent applications (reverse chronological; Issued first, then Filed)
+# US Patents and filed patent applications (reverse chronological; Issued first, then Filed)
 more_note: "... and 12 additional patents approved / in filing."
 
 patents:
@@ -10,6 +10,7 @@ patents:
       - name: Kale, A.
     number: US Patent 12,749,293
     status: Issued
+    url: https://patents.google.com/patent/US12749293B2/en
 
   - title: Semantic Mixing and Style Transfer Utilizing a Composable Diffusion Neural Network
     inventors:
@@ -19,6 +20,7 @@ patents:
       - name: Kale, A.
     number: US Patent 12,694,484
     status: Issued
+    url: https://patents.google.com/patent/US12694484B2/en
 
   - title: Encoding Image Values Through Attribute Conditioning
     inventors:
@@ -29,6 +31,7 @@ patents:
       - name: Kale, A.
     number: US Patent 12,675,975
     status: Issued
+    url: https://patents.google.com/patent/US12675975B2/en
 
   - title: Color Conditioned Diffusion Prior
     inventors:
@@ -41,6 +44,7 @@ patents:
       - name: Kale, A.
     number: US Patent 12,586,271
     status: Issued
+    url: https://patents.google.com/patent/US12586271B2/en
 
   - title: Controllable Diffusion Model
     inventors:
@@ -54,6 +58,7 @@ patents:
       - name: Kale, A.
     number: US Patent 12,555,288
     status: Issued
+    url: https://patents.google.com/patent/US12555288B2/en
 
   - title: Utilizing a Diffusion Neural Network for Mask Aware Image and Typography Editing
     inventors:
@@ -66,6 +71,7 @@ patents:
       - name: Marri, N.
     number: US Patent 12,536,722
     status: Issued
+    url: https://patents.google.com/patent/US12536722B2/en
 
   - title: Utilizing a Diffusion Prior Neural Network for Text Guided Digital Image Editing
     inventors:
@@ -76,6 +82,7 @@ patents:
       - name: Kale, A.
     number: US Patent 12,530,822
     status: Issued
+    url: https://patents.google.com/patent/US12530822B2/en
 
   - title: Preset Style Transfer
     inventors:
@@ -85,6 +92,7 @@ patents:
       - name: Kale, A.
     number: US Patent 12,406,334
     status: Issued
+    url: https://patents.google.com/patent/US12406334B2/en
 
   - title: Negative Prompting Image Generation Models with Attention Composition
     inventors:
@@ -94,6 +102,7 @@ patents:
         self: true
     number: US Patent App. 18/957,769
     status: Filed
+    url: https://patents.google.com/patent/US20260148426A1/en
 
   - title: Reference Image Structure Match Using Diffusion Models
     inventors:
@@ -106,6 +115,7 @@ patents:
       - name: Lin, Z.
     number: US Patent App. 18/947,959
     status: Filed
+    url: https://patents.google.com/patent/US20250308083A1/en
 
   - title: Spatially Aware Color Conditioning for Diffusion Neural Networks
     inventors:
@@ -116,6 +126,7 @@ patents:
       - name: Mironica, I.
     number: US Patent App. 18/925,604
     status: Filed
+    url: https://patents.google.com/patent/US20260119843A1/en
 
   - title: Zero Shot Content Customization and Composition
     inventors:
@@ -130,6 +141,7 @@ patents:
       - name: et al.
     number: US Patent App. 18/913,107
     status: Filed
+    url: https://patents.google.com/patent/US20260105646A1/en
 
   - title: Style-Based Image Generation
     inventors:
@@ -141,6 +153,7 @@ patents:
       - name: Marri, N.
     number: US Patent App. 18/903,151
     status: Filed
+    url: https://patents.google.com/patent/US20250117973A1/en
 
   - title: Adjustable Visual Intensity for Image Generation
     inventors:
@@ -149,6 +162,7 @@ patents:
       - name: Kale, A.
     number: US Patent App. 18/823,857
     status: Filed
+    url: https://patents.google.com/patent/US20260065519A1/en
 
   - title: Style Matching Using Layer-Wise Masks
     inventors:
@@ -162,6 +176,7 @@ patents:
       - name: Kale, A.
     number: US Patent App. 18/816,765
     status: Filed
+    url: https://patents.google.com/patent/US20260065515A1/en
 
   - title: Custom Image and Concept Combiner Using Diffusion Models
     inventors:
@@ -172,6 +187,7 @@ patents:
       - name: Kale, A.
     number: US Patent App. 18/595,096
     status: Filed
+    url: https://patents.google.com/patent/US20250278816A1/en
 
   - title: Selectively Conditioning Layers of a Neural Network with Stylization Prompts for Digital Image Generation
     inventors:
@@ -181,6 +197,7 @@ patents:
       - name: Kale, A.
     number: US Patent App. 18/459,186
     status: Filed
+    url: https://patents.google.com/patent/US20250077842A1/en
 
   - title: Abstract Background Generation
     inventors:
@@ -189,3 +206,4 @@ patents:
       - name: Kale, A.
     number: US Patent App. 18/312,246
     status: Filed
+    url: https://patents.google.com/patent/US20240371048A1/en
