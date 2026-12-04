@@ -469,14 +469,13 @@ def render_patents(patents_data: dict[str, Any]) -> str:
         rows.append(
             f"""
             <li class="patent-row">
-              <div class="patent-main">
-                <h3 class="patent-title">{esc(pat["title"])}</h3>
-                <p class="patent-inventors">{render_authors(pat.get("inventors", []))}</p>
-              </div>
-              <div class="patent-meta">
-                <span class="patent-number">{esc(pat["number"])}</span>
-                <span class="patent-status {status_cls}">{esc(status)}</span>
-              </div>
+              <span class="patent-status {status_cls}">{esc(status)}</span>
+              <span class="patent-number">{esc(pat["number"])}</span>
+              <p class="patent-line">
+                <strong class="patent-title">{esc(pat["title"])}</strong>
+                <span class="patent-sep" aria-hidden="true">&mdash;</span>
+                <span class="patent-inventors">{render_authors(pat.get("inventors", []))}</span>
+              </p>
             </li>"""
         )
 
